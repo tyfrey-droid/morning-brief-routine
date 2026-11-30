@@ -1469,3 +1469,30 @@ Tweak to try next run: last run's tweak (search software name + version number o
   everything it surfaces is already carried. Next time, before searching, grep the archives for the last 30 days
   of WORKFLOW headlines and search explicitly OUTSIDE those products — try the pre-production side (treatments,
   shot lists, call sheets, client proposals) which has never produced a bullet, rather than editing software.
+
+## 2026-11-30 (Mon)
+- CORRECTION to the 2026-11-27 entry: the buoy/tide "nulls" were NOT a workflow bug. `conditions.json` uses the keys
+  `buoy_46258_mission_bay`, `buoy_46225_torrey_pines` and `tides_san_diego_9410170`; Friday's inspection read
+  `buoys`/`tides`, which do not exist, and reported the absent keys as offline feeds. The NDBC/CO-OPS steps are fine
+  and were fine Friday too, so Friday's Surf section shipped "unavailable" on tide and water temp for no reason.
+  Read the real key names before declaring a feed down.
+- Real data issue today: both Scripps buoys returned an identical 73.2°F water temp, ~10° above the late-November
+  norm of 58–63°F. Identical to the tenth at two separate buoys is a parse/unit artifact, not weather, so Water
+  shipped as "unavailable" with the reason stated. Worth a sanity bound in the workflow (flag water temp outside
+  ~55–75°F) rather than trusting the raw value.
+- Thin/empty: 🎥 Gear ran the placeholder — every candidate was either already carried (Kondor Blue GoPro cage,
+  Lumix SHX1 reviewed Nov 18) or outside 14 days (Accsoon CineView SE 4K is February, Canon lens kits Nov 5,
+  Wooden Camera DMCv2 is 2017). 🔋 EV omitted: the only Lightning item was NHTSA 25V-863, which is a 2025 filing,
+  and the pickuptrucktalk "known problems" piece is a recap, not news. 🧬 Mito omitted — PubMed sorted by pub_date
+  returns 2027-dated journal issues of nanomedicine/oncology papers; nothing on m.3243A>G or MELAS therapy.
+  🎒 School ran one bullet: the only new mail was a per-child quarterly attendance update (child-specific, not a
+  campus broadcast → excluded) and a December menu email (excluded by rule), so the bullet is the Dec 2 winter
+  celebration re-run under the "now imminent" clause.
+- ⚡ Tech ran with no WORKFLOW item for the third run running. The pre-production angle I promised to try did
+  surface real candidates, but both were date-excluded: Descript's Nov 6 release (comments exporting as markers
+  into Premiere/Resolve/Pro Tools — genuinely useful, 24 days old) and Gemini in-app file editing (Oct 29).
+  The 14-day window is the binding constraint, not the search angle. Next run: check Descript/Topaz/Frame.io
+  changelogs at the START of the window rather than after the news pass, so a good item is caught while fresh.
+- Egress: app.smore.com, www.cined.com and www.newsshooter.com all failed DNS resolution (not 403 — they are
+  outside the session's allowed domains). Gear and the Foster Smore are both unreachable directly as a result;
+  Gear now depends entirely on what WebSearch surfaces, which is why it keeps coming up empty.
