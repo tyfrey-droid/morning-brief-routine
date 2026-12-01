@@ -1,5 +1,5 @@
 {
-  "fetched_at_utc": "2026-12-01T00:22:44Z",
+  "fetched_at_utc": "2026-12-01T02:05:24Z",
   "location": {
     "weather": "La Mesa, CA 91942 (NWS SGX point forecast)",
     "surf": "Mission Beach / Pacific Beach, San Diego"
@@ -7,16 +7,6 @@
   "weather": {
     "updated": "2026-11-30T20:29:07+00:00",
     "periods": [
-      {
-        "name": "This Afternoon",
-        "temperature": 69,
-        "temperatureUnit": "F",
-        "windSpeed": "5 mph",
-        "windDirection": "S",
-        "shortForecast": "Rain Showers",
-        "detailedForecast": "Rain showers. Cloudy, with a high near 69. South wind around 5 mph. Chance of precipitation is 70%. New rainfall amounts less than a tenth of an inch possible.",
-        "precipChancePct": 71
-      },
       {
         "name": "Tonight",
         "temperature": 59,
@@ -46,23 +36,33 @@
         "shortForecast": "Rain Showers",
         "detailedForecast": "Rain showers. Mostly cloudy, with a low around 52. Southwest wind 5 to 15 mph, with gusts as high as 25 mph. Chance of precipitation is 100%. New rainfall amounts between 1 and 2 inches possible.",
         "precipChancePct": 100
+      },
+      {
+        "name": "Wednesday",
+        "temperature": 67,
+        "temperatureUnit": "F",
+        "windSpeed": "0 to 5 mph",
+        "windDirection": "NW",
+        "shortForecast": "Chance Rain Showers",
+        "detailedForecast": "A chance of rain showers before 4pm. Mostly sunny, with a high near 67. Northwest wind 0 to 5 mph. Chance of precipitation is 40%. New rainfall amounts less than a tenth of an inch possible.",
+        "precipChancePct": 35
       }
     ]
   },
   "buoy_46258_mission_bay": {
-    "observed_utc": "2026-11-30T23:56Z",
-    "waveHeightFt": 3.9,
+    "observed_utc": "2026-12-01T01:26Z",
+    "waveHeightFt": 3.6,
     "dominantPeriodS": 13,
-    "avgPeriodS": 8.1,
-    "meanWaveDirDeg": 259,
+    "avgPeriodS": 7.1,
+    "meanWaveDirDeg": 253,
     "waterTempF": 73.2
   },
   "buoy_46225_torrey_pines": {
-    "observed_utc": "2026-11-30T23:56Z",
-    "waveHeightFt": 3.6,
-    "dominantPeriodS": 13,
-    "avgPeriodS": 7.8,
-    "meanWaveDirDeg": 259,
+    "observed_utc": "2026-12-01T01:26Z",
+    "waveHeightFt": 3.3,
+    "dominantPeriodS": 12,
+    "avgPeriodS": 6.5,
+    "meanWaveDirDeg": 257,
     "waterTempF": 73.2
   },
   "tides_san_diego_9410170": [
