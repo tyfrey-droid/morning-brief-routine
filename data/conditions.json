@@ -1,68 +1,68 @@
 {
-  "fetched_at_utc": "2026-11-30T13:45:42Z",
+  "fetched_at_utc": "2026-12-01T00:09:17Z",
   "location": {
     "weather": "La Mesa, CA 91942 (NWS SGX point forecast)",
     "surf": "Mission Beach / Pacific Beach, San Diego"
   },
   "weather": {
-    "updated": "2026-11-30T11:50:57+00:00",
+    "updated": "2026-11-30T20:29:07+00:00",
     "periods": [
       {
-        "name": "Overnight",
-        "temperature": 57,
-        "temperatureUnit": "F",
-        "windSpeed": "0 mph",
-        "windDirection": "",
-        "shortForecast": "Chance Rain Showers",
-        "detailedForecast": "A chance of rain showers. Mostly cloudy, with a low around 57. Southeast wind around 0 mph. Chance of precipitation is 30%. New rainfall amounts less than a tenth of an inch possible.",
-        "precipChancePct": 30
-      },
-      {
-        "name": "Monday",
+        "name": "This Afternoon",
         "temperature": 69,
         "temperatureUnit": "F",
         "windSpeed": "5 mph",
         "windDirection": "S",
-        "shortForecast": "Rain Showers Likely",
-        "detailedForecast": "Rain showers likely. Mostly cloudy, with a high near 69. South wind around 5 mph. Chance of precipitation is 60%. New rainfall amounts between a tenth and quarter of an inch possible.",
-        "precipChancePct": 55
+        "shortForecast": "Rain Showers",
+        "detailedForecast": "Rain showers. Cloudy, with a high near 69. South wind around 5 mph. Chance of precipitation is 70%. New rainfall amounts less than a tenth of an inch possible.",
+        "precipChancePct": 71
       },
       {
-        "name": "Monday Night",
+        "name": "Tonight",
         "temperature": 59,
         "temperatureUnit": "F",
         "windSpeed": "5 to 10 mph",
         "windDirection": "S",
         "shortForecast": "Rain Showers",
-        "detailedForecast": "Rain showers before 1am, then showers and thunderstorms. Cloudy, with a low around 59. South wind 5 to 10 mph. Chance of precipitation is 80%. New rainfall amounts between a quarter and half of an inch possible.",
-        "precipChancePct": 78
+        "detailedForecast": "Rain showers. Cloudy, with a low around 59. South wind 5 to 10 mph. Chance of precipitation is 80%. New rainfall amounts between a quarter and half of an inch possible.",
+        "precipChancePct": 81
       },
       {
         "name": "Tuesday",
         "temperature": 68,
         "temperatureUnit": "F",
-        "windSpeed": "10 to 20 mph",
+        "windSpeed": "10 to 25 mph",
         "windDirection": "S",
         "shortForecast": "Showers And Thunderstorms",
-        "detailedForecast": "Rain showers likely before 10am, then showers and thunderstorms. Some of the storms could produce heavy rain. Cloudy, with a high near 68. South wind 10 to 20 mph, with gusts as high as 35 mph. Chance of precipitation is 100%. New rainfall amounts between 1 and 2 inches possible.",
+        "detailedForecast": "A chance of rain showers before 10am, then showers and thunderstorms. Mostly cloudy, with a high near 68. South wind 10 to 25 mph, with gusts as high as 40 mph. Chance of precipitation is 100%. New rainfall amounts between 1 and 2 inches possible.",
+        "precipChancePct": 100
+      },
+      {
+        "name": "Tuesday Night",
+        "temperature": 52,
+        "temperatureUnit": "F",
+        "windSpeed": "5 to 15 mph",
+        "windDirection": "SW",
+        "shortForecast": "Rain Showers",
+        "detailedForecast": "Rain showers. Mostly cloudy, with a low around 52. Southwest wind 5 to 15 mph, with gusts as high as 25 mph. Chance of precipitation is 100%. New rainfall amounts between 1 and 2 inches possible.",
         "precipChancePct": 100
       }
     ]
   },
   "buoy_46258_mission_bay": {
-    "observed_utc": "2026-11-30T12:56Z",
-    "waveHeightFt": 3.6,
-    "dominantPeriodS": 14,
-    "avgPeriodS": 7.5,
-    "meanWaveDirDeg": 267,
+    "observed_utc": "2026-11-30T22:56Z",
+    "waveHeightFt": 3.3,
+    "dominantPeriodS": 13,
+    "avgPeriodS": 6.7,
+    "meanWaveDirDeg": 260,
     "waterTempF": 73.2
   },
   "buoy_46225_torrey_pines": {
-    "observed_utc": "2026-11-30T12:56Z",
-    "waveHeightFt": 2.6,
+    "observed_utc": "2026-11-30T22:56Z",
+    "waveHeightFt": 3.6,
     "dominantPeriodS": 13,
-    "avgPeriodS": 6.5,
-    "meanWaveDirDeg": 237,
+    "avgPeriodS": 7.9,
+    "meanWaveDirDeg": 259,
     "waterTempF": 73.2
   },
   "tides_san_diego_9410170": [
@@ -110,31 +110,31 @@
   "swell_forecast_open_meteo": [
     {
       "date": "2026-11-30",
-      "waveHeightMaxFt": 4.003,
-      "swellHeightMaxFt": 3.346,
-      "swellPeriodMaxS": 10.30,
+      "waveHeightMaxFt": 4.134,
+      "swellHeightMaxFt": 3.412,
+      "swellPeriodMaxS": 10.35,
       "swellDirDeg": 267
     },
     {
       "date": "2026-12-01",
-      "waveHeightMaxFt": 9.252,
-      "swellHeightMaxFt": 7.218,
-      "swellPeriodMaxS": 10.95,
-      "swellDirDeg": 251
+      "waveHeightMaxFt": 9.580,
+      "swellHeightMaxFt": 7.349,
+      "swellPeriodMaxS": 10.85,
+      "swellDirDeg": 241
     },
     {
       "date": "2026-12-02",
-      "waveHeightMaxFt": 8.465,
-      "swellHeightMaxFt": 7.415,
-      "swellPeriodMaxS": 9.25,
-      "swellDirDeg": 227
+      "waveHeightMaxFt": 8.793,
+      "swellHeightMaxFt": 8.530,
+      "swellPeriodMaxS": 9.15,
+      "swellDirDeg": 239
     },
     {
       "date": "2026-12-03",
-      "waveHeightMaxFt": 6.890,
-      "swellHeightMaxFt": 5.118,
-      "swellPeriodMaxS": 9.45,
-      "swellDirDeg": 271
+      "waveHeightMaxFt": 7.415,
+      "swellHeightMaxFt": 5.577,
+      "swellPeriodMaxS": 9.10,
+      "swellDirDeg": 267
     }
   ]
 }
