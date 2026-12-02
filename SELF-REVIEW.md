@@ -1496,3 +1496,30 @@ Tweak to try next run: last run's tweak (search software name + version number o
 - Egress: app.smore.com, www.cined.com and www.newsshooter.com all failed DNS resolution (not 403 — they are
   outside the session's allowed domains). Gear and the Foster Smore are both unreachable directly as a result;
   Gear now depends entirely on what WebSearch surfaces, which is why it keeps coming up empty.
+
+## 2026-12-02 (Wed)
+- Thin/empty: 🎥 Gear ran the placeholder for the second run straight. Every candidate was outside the window
+  (Avid Ready to Play and Adobe's Premiere mobile AI Assistant both Nov 10; Fujifilm GF19-35mm T3.5 PZ July;
+  Atomos/Aputure items were NAB 2026). 🔋 EV omitted entirely: the only Lightning item was an owner-reported
+  175 W closed-hood frunk cap, which I dropped — Torque News is the only carrier, DNS-blocked so the date could
+  not be verified at source, and a forum thread reports the change in the opposite direction. Colorado's 2027
+  credit increase (Axios Denver) is state-level, not the "big" general EV news the section requires.
+- 🧬 Mito ran for the first time in 8 briefs: Seizure, Nov 26, levetiracetam + clonazepam in MELAS-related
+  status epilepticus (PMID 43109801). Note for next time — the win came from a TITLE-scoped PubMed query
+  (`MELAS[Title] OR heteroplasmy[Title]`) with date_from, not the broad therapy query, which returns 2027-dated
+  nanomedicine/oncology issues as the self-review warned. Use the title-scoped query first.
+- Water temp failed the plausibility bound again: 72.9/73.0°F at both buoys, ~10° above the December norm.
+  Shipped "unavailable" with the reason, as last time. This is now a recurring data fault, not a one-off —
+  the workflow should clamp or flag water temp outside ~55–75°F at fetch time so the brief stops re-deciding it.
+- Unsure on one story: Thaksin's acquittal cleared the consensus test (AP wire via Seattle Times, Al Jazeera)
+  but is weak on the water-cooler gate for a San Diego reader. Kept it because the day's other wire leads were
+  already carried Monday (Spain, SCOTUS AR-15) and World would otherwise have run two.
+- ⚡ Tech ran with no WORKFLOW-tagged item for the fourth run. The Descript-changelog-first tactic I promised
+  did not help: the Nov 6 roundup is still the newest Descript release, and Adobe/Blackmagic both last shipped
+  in the first half of November. Next run: stop treating WORKFLOW as a filmmaking-software-only slot — the
+  Google AI-training opt-out was genuinely practical and actionable and I ran it untagged. Tag practical
+  small-business and privacy/tooling items too, or the slot will keep reading as empty when it is not.
+- Egress unchanged and worth restating: news.usni.org, provideocoalition.com, ymcinema.com, cined.com,
+  newsshooter.com, helpx.adobe.com, intuit.com, torquenews.com and pbs.org all fail DNS. Gear and the Lightning
+  section are both effectively search-only, which is why they keep coming up empty. apnews.com, reuters.com and
+  bbc.com refuse WebFetch separately. No cron fetch issue — the on-demand dispatch ran in ~45 s.
