@@ -1523,3 +1523,31 @@ Tweak to try next run: last run's tweak (search software name + version number o
   newsshooter.com, helpx.adobe.com, intuit.com, torquenews.com and pbs.org all fail DNS. Gear and the Lightning
   section are both effectively search-only, which is why they keep coming up empty. apnews.com, reuters.com and
   bbc.com refuse WebFetch separately. No cron fetch issue — the on-demand dispatch ran in ~45 s.
+
+## 2026-12-04 (Fri)
+- Thin sections: 🔋 EV omitted for the second run straight — every Lightning recall surfaced (25V863 rollaway, 26V155
+  trailer module) dates to Feb/Mar 2026, no Power-Up release in the window, and the week's general EV news was minor
+  (Electrify America/Capital One cash back, Hyundai's Korean E-pit expansion, a Walmart stall count). 🧬 Mito omitted:
+  the title-scoped PubMed query worked again but returned only case reports (JACC Case Rep MELAS+TTN cardiac arrest
+  Dec 3; MGME1 myopathy Dec 1) which the relevance filter excludes outright, plus two items just outside 14 days
+  (Finsterer's GLP-1/m.3243A>G letter Nov 17; the Lodz tissue-heteroplasmy diagnostic paper Nov 11 — the urine-sediment
+  finding would have qualified a week earlier, which is an argument for running Mito every brief rather than catching up).
+- 🎥 Gear broke its three-run empty streak with the Nikon Z70 (Dec 2, internal 8K/60p N-RAW on APS-C, $2,199.95).
+  Two date-excluded near-misses worth noting so I don't re-chase them: Panasonic LUMIX SHX1 announced Nov 17 (17 days,
+  shipping Dec–Jan, so it will NOT re-qualify — it is already carried-adjacent and aged out), Sony FX6 v6.02 Nov 5.
+- ⚡ Tech: acted on last run's note and tagged WORKFLOW on a non-filmmaking item (the Anthropic consolidation with the
+  Dec 14 Claude Design shutdown deadline). That is the right read — two WORKFLOW bullets this issue versus zero for
+  the previous four. Keep tagging actionable tooling/deadline items, not just NLE features.
+- Sourcing compromise to watch: the Resolve 21.2.1 bullet cites blackmagicdesign.com as primary even though the domain
+  is DNS-blocked here, so the Dec 1–2 date rests on two secondary reports (Pickr, DaVinci Resolve Club) agreeing.
+  Within the window either way, but it is the one item this issue whose date I could not confirm at source.
+- Water temp failed the plausibility bound for the THIRD consecutive brief: 71.4°F (46258) and 72.5°F (46225), ~10°
+  above the early-December norm. Shipped "unavailable" again. This needs fixing in fetch-conditions.yml — clamp or flag
+  water temp outside ~55–75°F at fetch time — not re-litigating in the brief every run.
+- US & Politics ran 2 bullets (Fort Hood stay lifted, Bolton sentencing today), which the rules allow. The Dec 11
+  funding lapse was dropped as a restatement of Wednesday's "nine days to a funding lapse" with no new development.
+  GW watch: correctly silent — the carrier's South China Sea transit was already carried Dec 2 and nothing moved since.
+- Egress unchanged: timesofsandiego.com, blackmagicdesign.com, nofilmschool.com, camerajabber.com, svgeurope.org,
+  cined.com, macrumors.com, apple.com, help.openai.com and us17.campaign-archive.com all fail DNS. The campaign-archive
+  block meant the HTEM December newsletter's actual winter-break dates could not be read — the bullet had to point at
+  the newsletter instead of carrying the dates. Worth asking the reader to allowlist campaign-archive.com.
