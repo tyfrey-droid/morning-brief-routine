@@ -1,69 +1,69 @@
 {
-  "fetched_at_utc": "2026-12-04T13:43:57Z",
+  "fetched_at_utc": "2026-12-04T19:47:03Z",
   "location": {
     "weather": "La Mesa, CA 91942 (NWS SGX point forecast)",
     "surf": "Mission Beach / Pacific Beach, San Diego"
   },
   "weather": {
-    "updated": "2026-12-04T08:57:44+00:00",
+    "updated": "2026-12-04T19:19:22+00:00",
     "periods": [
       {
-        "name": "Overnight",
-        "temperature": 54,
+        "name": "Today",
+        "temperature": 63,
         "temperatureUnit": "F",
-        "windSpeed": "0 mph",
-        "windDirection": "",
-        "shortForecast": "Partly Cloudy",
-        "detailedForecast": "Partly cloudy, with a low around 54. Southwest wind around 0 mph.",
-        "precipChancePct": 6
-      },
-      {
-        "name": "Friday",
-        "temperature": 64,
-        "temperatureUnit": "F",
-        "windSpeed": "0 to 10 mph",
+        "windSpeed": "5 to 10 mph",
         "windDirection": "W",
         "shortForecast": "Sunny",
-        "detailedForecast": "Sunny, with a high near 64. West wind 0 to 10 mph.",
-        "precipChancePct": 6
+        "detailedForecast": "Sunny, with a high near 63. West wind 5 to 10 mph.",
+        "precipChancePct": 1
       },
       {
-        "name": "Friday Night",
-        "temperature": 47,
+        "name": "Tonight",
+        "temperature": 46,
         "temperatureUnit": "F",
-        "windSpeed": "0 to 5 mph",
+        "windSpeed": "5 mph",
         "windDirection": "NE",
-        "shortForecast": "Clear",
-        "detailedForecast": "Clear, with a low around 47. Northeast wind 0 to 5 mph.",
-        "precipChancePct": 0
+        "shortForecast": "Mostly Clear",
+        "detailedForecast": "Mostly clear, with a low around 46. Northeast wind around 5 mph.",
+        "precipChancePct": 1
       },
       {
         "name": "Saturday",
         "temperature": 64,
         "temperatureUnit": "F",
         "windSpeed": "0 to 5 mph",
-        "windDirection": "N",
+        "windDirection": "NE",
         "shortForecast": "Sunny",
-        "detailedForecast": "Sunny, with a high near 64. North wind 0 to 5 mph.",
+        "detailedForecast": "Sunny, with a high near 64. Northeast wind 0 to 5 mph.",
+        "precipChancePct": 0
+      },
+      {
+        "name": "Saturday Night",
+        "temperature": 45,
+        "temperatureUnit": "F",
+        "windSpeed": "5 mph",
+        "windDirection": "NE",
+        "shortForecast": "Mostly Clear",
+        "detailedForecast": "Mostly clear, with a low around 45. Northeast wind around 5 mph.",
         "precipChancePct": 0
       }
     ]
   },
   "buoy_46258_mission_bay": {
-    "observed_utc": "2026-12-04T12:56Z",
-    "waveHeightFt": 7.9,
+    "observed_utc": "2026-12-04T19:26Z",
+    "waveHeightFt": 8.2,
     "dominantPeriodS": 8,
-    "avgPeriodS": 6.3,
-    "meanWaveDirDeg": 284,
-    "waterTempF": 71.4
+    "avgPeriodS": 6.6,
+    "meanWaveDirDeg": 289,
+    "waterTempF": 72.0
   },
   "buoy_46225_torrey_pines": {
-    "observed_utc": "2026-12-04T12:56Z",
-    "waveHeightFt": 6.9,
-    "dominantPeriodS": 7,
-    "avgPeriodS": 5.8,
-    "meanWaveDirDeg": 291,
-    "waterTempF": 72.5
+    "observed_utc": "2026-12-04T19:26Z",
+    "waveHeightFt": 6.6,
+    "dominantPeriodS": 8,
+    "avgPeriodS": 6.1,
+    "meanWaveDirDeg": 284,
+    "waterTempF": 72.3
   },
   "tides_san_diego_9410170": [
     {
