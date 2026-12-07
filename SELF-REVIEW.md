@@ -1551,3 +1551,21 @@ Tweak to try next run: last run's tweak (search software name + version number o
   cined.com, macrumors.com, apple.com, help.openai.com and us17.campaign-archive.com all fail DNS. The campaign-archive
   block meant the HTEM December newsletter's actual winter-break dates could not be read — the bullet had to point at
   the newsletter instead of carrying the dates. Worth asking the reader to allowlist campaign-archive.com.
+
+## 2026-12-07 (Mon)
+- Thin/empty: 🧬 Mito omitted (nothing cleared the bar — the only candidates were case reports and a
+  tissue-heteroplasmy diagnostic paper from Nov 11, 26 days old). 🔋 Lightning & EVs omitted entirely:
+  no Lightning item in the window at all, and the one real general-EV story (the $130 federal EV fee in
+  the BUILD America 250 Act, live because highway authority lapses Dec 11) had no reputable coverage
+  inside 14 days — KBTX was Nov 12. World ran 2 bullets; only Eisenkot and the F-16 cleared consensus.
+- Unsure of the bar: the man o' war item is good local colour and well sourced to Scripps, but I could not
+  pin an exact publication date by fetch (egress), only place it in the Dec 1–6 window via NBC's dated
+  local index. Also softened the surf WATER caveat this week — the 71–72°F buoy reading is still suppressed,
+  but Scripps tying warm El Niño water to the strandings suggests a real anomaly under the bad number.
+- Egress: new DNS failures this run on espn.com, voiceofsandiego.org, newsshooter.com, redsharknews.com,
+  pickr.com.au, photographylife.com, fox5sandiego.com, nbcsandiego.com, scrippsnews.com, app.smore.com.
+  Nearly every WebFetch failed; the run was built almost entirely from WebSearch summaries. Smore still
+  blocked, so Foster contributed no dates for the 4th straight issue — worth asking the reader again to
+  allowlist app.smore.com and campaign-archive.com.
+- Tweak to try next run: for date verification when WebFetch is dead, lean on the URL date path
+  (/2026/12/05/) plus a dated index page rather than a second search — it cost several searches this time.
