@@ -1569,3 +1569,35 @@ Tweak to try next run: last run's tweak (search software name + version number o
   allowlist app.smore.com and campaign-archive.com.
 - Tweak to try next run: for date verification when WebFetch is dead, lean on the URL date path
   (/2026/12/05/) plus a dated index page rather than a second search — it cost several searches this time.
+
+## 2026-12-09 (Wed)
+- Thin/empty: 🧬 Mito omitted (PubMed turned up only reviews, case reports and a 22-year transplant
+  follow-up; the one December item was a migraine/bioenergetics review with no named drug or trial).
+  🔋 EVs ran 1 bullet — no Lightning item existed in the window at all: the newest forum software thread
+  (TCU-26.2.12.2.2) is ~18 days old, past the 14-day limit, and NHTSA shows nothing new since 25V863.
+  🎒 School ran 1 bullet; the Color Run wrap-up was excluded as fundraising with no action attached, and
+  the 4th-grade STEAM newsletter arrived as a schoolmessenger-hosted PDF whose host is DNS-blocked here,
+  so no curriculum line. No Foster mail at all since Dec 7. 🏀 Sports led with the Warriors, not the
+  Blazers — Portland was idle Dec 6–9 (next at Dallas Dec 10) and had no development.
+- Unsure of the bar: the Kaua'i firecracker-permit bullet is slim, and its only source is the county
+  press-release index rather than a dated permalink. Kept it because the Dec 31 deadline is actionable
+  and the alternative was a 1-bullet section. Also leaned on an Al Jazeera/Arab News/National cluster
+  for Gaza rather than a wire desk — none of the wires surfaced in search for that story.
+- GW watch: correctly silent. Searches surfaced only the Nov 30 South China Sea transit (carried Dec 2)
+  and the July/August Da Nang port call. No December movement reported.
+- WATER TEMP — stop shipping "unavailable" and diagnose it. Fourth consecutive issue at 71–72°F when the
+  early-December norm is ~59–61°F. Suspicion is not a sensor fault but a parsing bug: fetch-conditions.yml
+  line ~54 reads `$15` as WTMP, which is right for a standard realtime2 row, but 46258/46225 are Scripps
+  Waverider buoys that report no WDIR/WSPD/GST/PRES/ATMP. If NDBC omits rather than MM-fills any of those
+  for these stations, the column index shifts and `$15` is a different field. 22°C is a plausible *summer*
+  SST here, which is what a stale-or-wrong-column read would look like. Do NOT patch blind — ndbc.noaa.gov
+  is DNS-blocked from this sandbox, so the fix cannot be tested from a run. Next step is to have the
+  workflow itself echo row 3 of 46258.txt into the job log once, read the log via `gh api`, count columns,
+  then fix the index.
+- Egress this run: cpf.navy.mil, newsshooter.com, quickbooks.intuit.com and track.spe.schoolmessenger.com
+  all fail DNS. WebFetch succeeded only on support.claude.com. Nearly the whole issue was built from
+  WebSearch summaries again. The two worth asking the reader to allowlist are app.smore.com (Foster, now
+  five issues with nothing) and track.spe.schoolmessenger.com (HTEM newsletters arrive as links to it).
+- Tweak to try next run: the URL-date-path heuristic from last run worked well and cost no extra searches
+  — keep it. New one: when a story's best sources are all regional (Gaza via Al Jazeera/Arab News), run one
+  explicit `site:reuters.com OR site:apnews.com` query before settling, rather than accepting the cluster.
