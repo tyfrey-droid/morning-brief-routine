@@ -52,7 +52,12 @@ jobs:
                 apd=($11=="MM")?"null":$11;
                 mwd=($12=="MM")?"null":$12;
                 wtmp=($15=="MM")?"null":sprintf("%.1f",$15*1.8+32);
-                printf "{\"observed_utc\":\"%s-%s-%sT%s:%sZ\",\"waveHeightFt\":%s,\"dominantPeriodS\":%s,\"avgPeriodS\":%s,\"meanWaveDirDeg\":%s,\"waterTempF\":%s}", $1,$2,$3,$4,$5,wvht,dpd,apd,mwd,wtmp
+                # Plausibility guard: SST off San Diego runs roughly 13-25 C
+                # year-round. Readings outside 10-27 C are flagged so the brief
+                # can show "unavailable" instead of publishing a bad number.
+                suspect="false";
+                if ($15!="MM" && ($15+0 < 10 || $15+0 > 27)) suspect="true";
+                printf "{\"observed_utc\":\"%s-%s-%sT%s:%sZ\",\"waveHeightFt\":%s,\"dominantPeriodS\":%s,\"avgPeriodS\":%s,\"meanWaveDirDeg\":%s,\"waterTempF\":%s,\"waterTempC\":%s,\"waterTempSuspect\":%s}", $1,$2,$3,$4,$5,wvht,dpd,apd,mwd,wtmp,($15=="MM")?"null":$15,suspect
               }' "tmp/${id}.txt"
             else
               echo null
@@ -61,22 +66,15 @@ jobs:
           BUOY_46258=$(fetch_buoy 46258)
           BUOY_46225=$(fetch_buoy 46225)
 
-          # --- DIAGNOSTIC: dump raw buoy header + first data row to the job log ---
-          # Scripps Waverider buoys report no WDIR/WSPD/GST/PRES/ATMP; if NDBC omits
-          # rather than MM-fills them the column index for WTMP shifts off $15, which
-          # would explain the implausible ~71F December readings. Count the columns here.
+          # Compact raw-row log (kept: the only way to audit NDBC data from the
+          # brief's sandbox, where ndbc.noaa.gov is DNS-blocked).
+          # RESOLVED 2026-12-11: realtime2 rows for 46258/46225 are a normal 19
+          # columns with MM-filled WDIR/WSPD/GST/PRES/ATMP, so $15 IS WTMP and the
+          # parser is correct. The implausible ~21.6C December water temps are
+          # coming from NDBC itself, not from a column shift. Hence the
+          # plausibility guard below rather than an index change.
           for B in 46258 46225; do
-            if [ -f "tmp/${B}.txt" ]; then
-              echo "::group::RAW ${B}.txt"
-              head -3 "tmp/${B}.txt"
-              echo "--- field count of row 3: $(awk 'NR==3{print NF}' "tmp/${B}.txt")"
-              echo "--- header field count:   $(awk 'NR==1{print NF}' "tmp/${B}.txt")"
-              echo "--- row3 numbered fields:"
-              awk 'NR==3{for(i=1;i<=NF;i++) printf "    $%d = %s\n", i, $i}' "tmp/${B}.txt"
-              echo "::endgroup::"
-            else
-              echo "RAW ${B}.txt: fetch failed, no file"
-            fi
+            [ -f "tmp/${B}.txt" ] && echo "RAW ${B} row3 ($(awk 'NR==3{print NF}' "tmp/${B}.txt") cols): $(awk 'NR==3' "tmp/${B}.txt")"
           done
 
           # --- NOAA tide predictions, San Diego station 9410170, today + tomorrow (Pacific) ---
