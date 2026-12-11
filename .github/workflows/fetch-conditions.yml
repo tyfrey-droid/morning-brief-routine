@@ -61,6 +61,24 @@ jobs:
           BUOY_46258=$(fetch_buoy 46258)
           BUOY_46225=$(fetch_buoy 46225)
 
+          # --- DIAGNOSTIC: dump raw buoy header + first data row to the job log ---
+          # Scripps Waverider buoys report no WDIR/WSPD/GST/PRES/ATMP; if NDBC omits
+          # rather than MM-fills them the column index for WTMP shifts off $15, which
+          # would explain the implausible ~71F December readings. Count the columns here.
+          for B in 46258 46225; do
+            if [ -f "tmp/${B}.txt" ]; then
+              echo "::group::RAW ${B}.txt"
+              head -3 "tmp/${B}.txt"
+              echo "--- field count of row 3: $(awk 'NR==3{print NF}' "tmp/${B}.txt")"
+              echo "--- header field count:   $(awk 'NR==1{print NF}' "tmp/${B}.txt")"
+              echo "--- row3 numbered fields:"
+              awk 'NR==3{for(i=1;i<=NF;i++) printf "    $%d = %s\n", i, $i}' "tmp/${B}.txt"
+              echo "::endgroup::"
+            else
+              echo "RAW ${B}.txt: fetch failed, no file"
+            fi
+          done
+
           # --- NOAA tide predictions, San Diego station 9410170, today + tomorrow (Pacific) ---
           TIDES=null
           BEGIN=$(TZ=America/Los_Angeles date +%Y%m%d)
