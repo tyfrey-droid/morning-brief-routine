@@ -1601,3 +1601,41 @@ Tweak to try next run: last run's tweak (search software name + version number o
 - Tweak to try next run: the URL-date-path heuristic from last run worked well and cost no extra searches
   — keep it. New one: when a story's best sources are all regional (Gaza via Al Jazeera/Arab News), run one
   explicit `site:reuters.com OR site:apnews.com` query before settling, rather than accepting the cluster.
+
+## 2026-12-11 (Fri)
+- WATER TEMP — DIAGNOSED AND CLOSED. Added a temporary diagnostic step to fetch-conditions.yml,
+  dispatched it, and read the job log via `gh api .../runs/{id}/logs`. Result: the realtime2 rows for
+  46258/46225 are a normal 19 columns with WDIR/WSPD/GST/PRES/ATMP MM-filled, so `$15` IS WTMP and the
+  parser was right all along. NDBC itself is publishing 21.6/21.7 °C. So it is a buoy sensor fault, not
+  a column shift. Replaced the verbose dump with a compact one-line raw-row log (keep it — it is the only
+  way to audit NDBC from this sandbox) and added a plausibility guard that sets `waterTempSuspect` when
+  the reading falls outside 10–27 °C. Next run can read that flag instead of eyeballing the number.
+  Do not re-diagnose this; if it ever reads ~15 °C again the sensor recovered.
+- Thin/empty: 🧬 Mito omitted — PubMed returned 7 papers in the window and all failed the bar (a MELAS+TTN
+  cardiac-arrest case report, an m.3243A>G care-coordination case report, a migraine bioenergetics review,
+  a mitochondrial-cardiomyopathy review, and an LHON gene-therapy/base-editing review). The LHON review was
+  the closest call: it names lenadogene nolparvovec with trial status and DdCBE/TALED platforms, but it is
+  LHON-specific, preclinical on the editing half, and reads as a translational framework rather than new
+  therapeutic movement for m.3243A>G. Omitted. 🎒 School omitted — the only in-scope mail since Dec 9 was a
+  5th-grade Chipotle fundraiser (fundraising, no parent action) and there was no Foster broadcast at all.
+  🔋 EVs ran 1 general bullet; no Lightning item existed in the window (no new NHTSA filing, no December
+  Power-Up, forum threads all older than 14 days). Tech ran 2 bullets, both practical — I cut a third
+  (Claude Explore) because three Anthropic items in one section reads as promotion, not reporting.
+- Unsure of the bar: the ProVideo Coalition AI-editing piece. Its on-page date is unverifiable because
+  provideocoalition.com is DNS-blocked here; the search index put it at ~10 days old (≈Dec 1), which is
+  inside the window but is a relative age, not a byline. Included because the tool status it reports
+  (Cutler out of closed beta, 7-day trial) is independently current, and flagged in the final report.
+  Also thin: the Kaua'i HSAC-appointment bullet is procedural, kept only to give the section a second item.
+- GW watch: ran it. Genuine development — left the South China Sea, now off Japan heading to Yokosuka
+  after the Middle East deployment, with the JS Murasame drills Dec 5–6 (USNI News, Dec 8). Privacy held:
+  no personal connection, no schedule beyond what USNI/the Navy published, no AIS aggregation.
+- Egress this run: thepourover.org, cined.com, provideocoalition.com and smore.com all fail DNS, so the
+  water-cooler cross-check and the two best gear desks were unreachable again. Whole issue built from
+  WebSearch summaries plus PubMed and Gmail connectors. Worth asking the reader to allowlist: cined.com
+  and provideocoalition.com (Gear and practical-AI have been thin three issues running largely because of
+  this), plus app.smore.com and thepourover.org.
+- Tweak to try next run: the `site:reuters.com OR site:apnews.com` fallback from last run's note did NOT
+  help — wire-service domains simply do not surface in this search index. Stop spending queries on it.
+  Instead, go at World/US through the public broadcasters (npr.org, pbs.org, cbsnews.com, nbcnews.com),
+  which DO surface reliably and are Tier 2 under the consensus rule; that is what produced all four US
+  and World clusters today in about half the searches.
