@@ -1,34 +1,14 @@
 {
-  "fetched_at_utc": "2026-12-11T13:45:29Z",
+  "fetched_at_utc": "2026-12-12T04:20:07Z",
   "location": {
     "weather": "La Mesa, CA 91942 (NWS SGX point forecast)",
     "surf": "Mission Beach / Pacific Beach, San Diego"
   },
   "weather": {
-    "updated": "2026-12-11T08:27:02+00:00",
+    "updated": "2026-12-11T20:42:33+00:00",
     "periods": [
       {
-        "name": "Overnight",
-        "temperature": 49,
-        "temperatureUnit": "F",
-        "windSpeed": "5 mph",
-        "windDirection": "NE",
-        "shortForecast": "Clear",
-        "detailedForecast": "Clear, with a low around 49. Northeast wind around 5 mph.",
-        "precipChancePct": 0
-      },
-      {
-        "name": "Friday",
-        "temperature": 71,
-        "temperatureUnit": "F",
-        "windSpeed": "5 to 10 mph",
-        "windDirection": "S",
-        "shortForecast": "Sunny",
-        "detailedForecast": "Sunny, with a high near 71. South wind 5 to 10 mph.",
-        "precipChancePct": 0
-      },
-      {
-        "name": "Friday Night",
+        "name": "Tonight",
         "temperature": 53,
         "temperatureUnit": "F",
         "windSpeed": "5 mph",
@@ -46,24 +26,48 @@
         "shortForecast": "Sunny",
         "detailedForecast": "Sunny, with a high near 68. South wind around 5 mph.",
         "precipChancePct": 0
+      },
+      {
+        "name": "Saturday Night",
+        "temperature": 48,
+        "temperatureUnit": "F",
+        "windSpeed": "5 mph",
+        "windDirection": "NE",
+        "shortForecast": "Mostly Clear",
+        "detailedForecast": "Mostly clear, with a low around 48. Northeast wind around 5 mph.",
+        "precipChancePct": 0
+      },
+      {
+        "name": "Sunday",
+        "temperature": 69,
+        "temperatureUnit": "F",
+        "windSpeed": "0 to 5 mph",
+        "windDirection": "SE",
+        "shortForecast": "Sunny",
+        "detailedForecast": "Sunny, with a high near 69. Southeast wind 0 to 5 mph.",
+        "precipChancePct": 0
       }
     ]
   },
   "buoy_46258_mission_bay": {
-    "observed_utc": "2026-12-11T12:56Z",
-    "waveHeightFt": 4.3,
+    "observed_utc": "2026-12-12T03:26Z",
+    "waveHeightFt": 5.9,
     "dominantPeriodS": 15,
-    "avgPeriodS": 9.3,
-    "meanWaveDirDeg": 278,
-    "waterTempF": 70.9
+    "avgPeriodS": 6.7,
+    "meanWaveDirDeg": 289,
+    "waterTempF": 71.4,
+    "waterTempC": 21.9,
+    "waterTempSuspect": false
   },
   "buoy_46225_torrey_pines": {
-    "observed_utc": "2026-12-11T12:56Z",
-    "waveHeightFt": 4.3,
-    "dominantPeriodS": 17,
-    "avgPeriodS": 10.2,
-    "meanWaveDirDeg": 271,
-    "waterTempF": 71.1
+    "observed_utc": "2026-12-12T03:56Z",
+    "waveHeightFt": 4.6,
+    "dominantPeriodS": 13,
+    "avgPeriodS": 6.3,
+    "meanWaveDirDeg": 253,
+    "waterTempF": 71.2,
+    "waterTempC": 21.8,
+    "waterTempSuspect": false
   },
   "tides_san_diego_9410170": [
     {
@@ -105,31 +109,31 @@
   "swell_forecast_open_meteo": [
     {
       "date": "2026-12-11",
-      "waveHeightMaxFt": 6.365,
-      "swellHeightMaxFt": 5.577,
-      "swellPeriodMaxS": 12.75,
-      "swellDirDeg": 280
+      "waveHeightMaxFt": 6.168,
+      "swellHeightMaxFt": 5.315,
+      "swellPeriodMaxS": 12.70,
+      "swellDirDeg": 281
     },
     {
       "date": "2026-12-12",
-      "waveHeightMaxFt": 6.234,
-      "swellHeightMaxFt": 5.315,
-      "swellPeriodMaxS": 8.55,
+      "waveHeightMaxFt": 6.168,
+      "swellHeightMaxFt": 5.577,
+      "swellPeriodMaxS": 8.60,
       "swellDirDeg": 274
     },
     {
       "date": "2026-12-13",
-      "waveHeightMaxFt": 4.396,
-      "swellHeightMaxFt": 3.871,
-      "swellPeriodMaxS": 8.65,
+      "waveHeightMaxFt": 4.593,
+      "swellHeightMaxFt": 4.199,
+      "swellPeriodMaxS": 8.70,
       "swellDirDeg": 282
     },
     {
       "date": "2026-12-14",
-      "waveHeightMaxFt": 2.887,
-      "swellHeightMaxFt": 2.297,
-      "swellPeriodMaxS": 8.55,
-      "swellDirDeg": 285
+      "waveHeightMaxFt": 3.018,
+      "swellHeightMaxFt": 2.428,
+      "swellPeriodMaxS": 8.60,
+      "swellDirDeg": 284
     }
   ]
 }
