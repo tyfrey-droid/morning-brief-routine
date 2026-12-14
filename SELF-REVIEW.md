@@ -1639,3 +1639,28 @@ Tweak to try next run: last run's tweak (search software name + version number o
   Instead, go at World/US through the public broadcasters (npr.org, pbs.org, cbsnews.com, nbcnews.com),
   which DO surface reliably and are Tier 2 under the consensus rule; that is what produced all four US
   and World clusters today in about half the searches.
+
+## 2026-12-14 (Mon)
+- Thin/empty: 🧬 Mito omitted — the only in-window-looking hit was the ERN/MMS MELAS consensus statement
+  (Eur J Neurol, DOI 10.1111/ene.70588), and a date check put it at April 18, 2026, so it failed the 14-day
+  rule outright rather than the relevance rule. Worth knowing for next time: PubMed's `sort_by: date` and the
+  start_date/end_date args on `search_articles` both appear to be ignored — all three calls returned
+  decade-old PMIDs. Sort by PMID descending instead and verify each date on the publisher page.
+  🎥 Gear ran 1 bullet and 🔋 EVs ran 1 (no Lightning item existed: no NHTSA filing, no December Power-Up,
+  no forum thread inside 14 days). 🇺🇸 US ran 2 — the Trump NDAA-veto remark was carried only by The Hill
+  among reputable desks, so under the consensus rule it could not stand alone; folded it into the funding
+  bullet instead, which kept the substance.
+- Unsure of the bar: the Gear bullet (Bionz X Research Sony firmware patching). Real trade reporting
+  (Digital Camera World, Dec 1) with live developments Dec 11/13, and it is Sony, but it is unsigned
+  third-party firmware on consumer bodies and touches nothing in the Cinema Line. Ran it with an explicit
+  "worth knowing about rather than worth running" caveat and a note explaining why the section is short.
+- Water temp: both buoys again reporting ~70–71°F, ~10° above the mid-December norm, neither flagged
+  suspect. Held to Friday's precedent and did not publish it as a reading. This is now two issues running —
+  if it persists, consider having fetch-conditions.yml stamp a seasonal-plausibility flag on the field.
+- Egress: app.smore.com, newsshooter.com, electrek.co, cined.com and provideocoalition.com all fail DNS.
+  Smore has now blocked the FOSTER half of 🎒 School for three issues straight. Highest-value allowlist
+  asks remain app.smore.com, then cined.com + provideocoalition.com + newsshooter.com.
+- Tweak that worked: last run's note to route World/US through public broadcasters held up — CBS, France 24,
+  ABC Australia, CBC, NBC and Al Jazeera carried every cluster. Next run: skip the generic
+  "<outlet> top stories <date>" query entirely and go straight to per-story verification searches; the
+  roundup query cost two calls and every story it surfaced had to be re-verified anyway.
