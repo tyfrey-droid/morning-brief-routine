@@ -1664,3 +1664,30 @@ Tweak to try next run: last run's tweak (search software name + version number o
   ABC Australia, CBC, NBC and Al Jazeera carried every cluster. Next run: skip the generic
   "<outlet> top stories <date>" query entirely and go straight to per-story verification searches; the
   roundup query cost two calls and every story it surfaced had to be re-verified anyway.
+
+## 2026-12-16 (Wed)
+- Thin/empty: 🔋 Lightning & EVs OMITTED entirely — nothing inside 14 days. No NHTSA filing or Ford notice for the
+  2023 Lightning (the only rollaway recall found, 25C69/25V863, is Dec 2025), no December Power-Up, and the forum
+  threads that looked promising (CSP 26B09 Intelligent Backup Power, SW Update 13) could not have their dates
+  confirmed because f150lightningforum.com fails DNS here — so they failed the date rule, not the relevance rule.
+  🎒 School omitted: only two HTEM mails since Monday, a lunch-menu correction and a pizza fundraiser, both
+  explicit EXCLUDEs. 🎥 Gear ran 2 after two candidates failed date checks (SmallHD PageOS 6.4.2 shipped Nov 17
+  though the trades covered it Dec 9; Sony FX6 v6.00 is March). ⚓ GW: correctly silent — she is home at Yokosuka
+  and nothing moved since Monday.
+- Unsure of the bar: the 🧬 Mito bullet (photoacoustic imaging in m.3243A>G, J Neuromuscul Dis, Dec 12). It is a
+  biomarker/diagnostic advance on the exact variant, which is an explicit INCLUDE, but it is exploratory, small,
+  and measures myopathy rather than anything neurological. Ran it with the limits stated plainly in the bullet.
+  Also unsure: the Claude phone-widget WORKFLOW item — genuinely new and usable, but the business use case is
+  mine, not the vendor's, so it is framed as a suggestion rather than a claim.
+- Water temp: both buoys again at 70-71°F, neither flagged suspect. Third issue running withholding it. This has
+  now cost three issues of a real data row; next step is to make fetch-conditions.yml stamp a seasonal-plausibility
+  flag (e.g. >8°F above the NDBC monthly climatology for 46258) so the row can say "sensor suspect" with authority.
+- Egress: timesofsandiego.com, voiceofsandiego.org, thehill.com, descript.canny.io, f150lightningforum.com and
+  app.smore.com all fail DNS, so every claim had to come through WebSearch summaries rather than the article page.
+  Highest-value allowlist asks are unchanged: app.smore.com first, then cined.com + newsshooter.com, then
+  f150lightningforum.com (it is the only way the EV section's owner-community carve-out can ever be date-verified).
+- Tweak that worked: skipping the generic "<outlet> top stories" query and going straight to per-story verification
+  searches with allowed_domains — every World/US cluster was confirmed on 3+ reputable desks in one query each.
+  Next run: run the allowed_domains list through a known-blocked set first (apnews.com, reuters.com, politico.com,
+  bbc.com, theguardian.com, reddit.com, caranddriver.com, motortrend.com, theathletic.com, arstechnica.com all
+  reject the user agent) — three searches this run died on a 400 and had to be reissued.
