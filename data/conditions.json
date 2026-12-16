@@ -1,20 +1,20 @@
 {
-  "fetched_at_utc": "2026-12-16T20:25:47Z",
+  "fetched_at_utc": "2026-12-16T21:04:44Z",
   "location": {
     "weather": "La Mesa, CA 91942 (NWS SGX point forecast)",
     "surf": "Mission Beach / Pacific Beach, San Diego"
   },
   "weather": {
-    "updated": "2026-12-16T08:30:33+00:00",
+    "updated": "2026-12-16T20:11:21+00:00",
     "periods": [
       {
-        "name": "Today",
+        "name": "This Afternoon",
         "temperature": 76,
         "temperatureUnit": "F",
-        "windSpeed": "0 to 5 mph",
-        "windDirection": "SW",
+        "windSpeed": "5 mph",
+        "windDirection": "W",
         "shortForecast": "Sunny",
-        "detailedForecast": "Sunny, with a high near 76. Southwest wind 0 to 5 mph.",
+        "detailedForecast": "Sunny, with a high near 76. West wind around 5 mph.",
         "precipChancePct": 0
       },
       {
@@ -29,42 +29,42 @@
       },
       {
         "name": "Thursday",
-        "temperature": 75,
+        "temperature": 74,
         "temperatureUnit": "F",
         "windSpeed": "0 to 5 mph",
         "windDirection": "NW",
         "shortForecast": "Sunny",
-        "detailedForecast": "Sunny, with a high near 75. Northwest wind 0 to 5 mph.",
+        "detailedForecast": "Sunny, with a high near 74. Northwest wind 0 to 5 mph.",
         "precipChancePct": 0
       },
       {
         "name": "Thursday Night",
-        "temperature": 48,
+        "temperature": 49,
         "temperatureUnit": "F",
-        "windSpeed": "5 to 10 mph",
+        "windSpeed": "0 to 5 mph",
         "windDirection": "NE",
-        "shortForecast": "Mostly Clear",
-        "detailedForecast": "Mostly clear, with a low around 48. Northeast wind 5 to 10 mph.",
+        "shortForecast": "Clear",
+        "detailedForecast": "Clear, with a low around 49. Northeast wind 0 to 5 mph.",
         "precipChancePct": 0
       }
     ]
   },
   "buoy_46258_mission_bay": {
-    "observed_utc": "2026-12-16T19:56Z",
+    "observed_utc": "2026-12-16T20:26Z",
     "waveHeightFt": 3.3,
-    "dominantPeriodS": 13,
-    "avgPeriodS": 8.5,
-    "meanWaveDirDeg": 287,
-    "waterTempF": 70.5,
-    "waterTempC": 21.4,
+    "dominantPeriodS": 17,
+    "avgPeriodS": 8.6,
+    "meanWaveDirDeg": 230,
+    "waterTempF": 70.7,
+    "waterTempC": 21.5,
     "waterTempSuspect": false
   },
   "buoy_46225_torrey_pines": {
-    "observed_utc": "2026-12-16T19:56Z",
+    "observed_utc": "2026-12-16T20:26Z",
     "waveHeightFt": 2.3,
-    "dominantPeriodS": 17,
+    "dominantPeriodS": 15,
     "avgPeriodS": 8.1,
-    "meanWaveDirDeg": 218,
+    "meanWaveDirDeg": 257,
     "waterTempF": 70.9,
     "waterTempC": 21.6,
     "waterTempSuspect": false
