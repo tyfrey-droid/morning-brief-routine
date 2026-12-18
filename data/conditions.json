@@ -1,5 +1,5 @@
 {
-  "fetched_at_utc": "2026-12-18T17:43:01Z",
+  "fetched_at_utc": "2026-12-18T17:54:08Z",
   "location": {
     "weather": "La Mesa, CA 91942 (NWS SGX point forecast)",
     "surf": "Mission Beach / Pacific Beach, San Diego"
@@ -12,9 +12,9 @@
         "temperature": 76,
         "temperatureUnit": "F",
         "windSpeed": "0 to 5 mph",
-        "windDirection": "NW",
+        "windDirection": "N",
         "shortForecast": "Sunny",
-        "detailedForecast": "Sunny, with a high near 76. Northwest wind 0 to 5 mph.",
+        "detailedForecast": "Sunny, with a high near 76. North wind 0 to 5 mph.",
         "precipChancePct": 0
       },
       {
