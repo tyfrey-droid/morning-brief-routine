@@ -1691,3 +1691,26 @@ Tweak to try next run: last run's tweak (search software name + version number o
   Next run: run the allowed_domains list through a known-blocked set first (apnews.com, reuters.com, politico.com,
   bbc.com, theguardian.com, reddit.com, caranddriver.com, motortrend.com, theathletic.com, arstechnica.com all
   reject the user agent) — three searches this run died on a 400 and had to be reissued.
+
+## 2026-12-18 (Fri)
+- Thin/empty: 🧬 Mito omitted — PubMed's 14-day window held only case reports, an iPSC-line resource
+  paper, phenotype series and Finsterer letters, all explicit EXCLUDEs; the only therapeutic movement
+  (Thiogenesis TTI-0102, zagociguat PRIZM, sonlicromanol KHENERFIN) all predates the window.
+  🎥 Gear ran 2 after the RØDE NTH-50 turned out to have run here on Dec 9 — I had it queued as a
+  find before grepping. 🔋 EV ran 1: no Lightning item of any kind in the window.
+- Unsure of the bar: the Hasselblad XCD 65 in Gear. It is a real announcement from an approved trade
+  but it is medium-format stills glass, so I wrote the relevance down honestly rather than inflating
+  it. Also the Philippine conviction in World — confirmed only on Philippine national desks (Rappler,
+  GMA, Inquirer) because the wire index had not caught up; four hours later it is surely everywhere,
+  but at write time it cleared consensus on national rather than international outlets.
+- Water temp: CHANGED APPROACH after three issues of withholding. Published the 70.9/70.7°F readings
+  with an explicit "treat as suspect" caveat naming the three reasons (≈10° above norm, unchanged
+  across four issues, suspect flag not set). Withholding a row four times running was costing more
+  than a flagged number does. Still worth making fetch-conditions.yml stamp a climatology check.
+- Egress: thepourover.org, kpbs.org, nba.com, thegardenisland.com, 4kshooters.net and ymcinema.com
+  all fail DNS, so the water-cooler cross-check and every trade fetch went through WebSearch
+  summaries. Allowlist asks, in order: thepourover.org (the TPO gate is currently unrunnable),
+  app.smore.com, then kpbs.org + thegardenisland.com.
+- Tweak that worked: grepping candidate headline keywords across ALL archives (not just 7 days)
+  before writing caught the NTH-50 repeat. Next run: do that grep immediately after shortlisting,
+  before spending searches verifying an item that is already dead.
