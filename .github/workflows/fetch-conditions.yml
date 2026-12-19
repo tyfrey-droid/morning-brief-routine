@@ -109,11 +109,16 @@ jobs:
 
           cat data/conditions.json
 
+      - name: Build Sunset Cliffs surf forecast (CDIP, NDBC, NWS, NOAA)
+        run: |
+          python3 scripts/surfcast.py data/surfcast.json || echo "surfcast failed; brief falls back to conditions.json"
+
       - name: Commit if changed
         run: |
           git config user.name "conditions-bot"
           git config user.email "actions@github.com"
           git add data/conditions.json
+          [ -f data/surfcast.json ] && git add data/surfcast.json
           if git diff --cached --quiet; then
             echo "No changes."
           else

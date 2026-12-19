@@ -51,15 +51,34 @@ the delay is variable and unbounded.
 Buoy notes: 46258/46225 are Scripps Waverider buoys — wave + water temp only,
 no wind. For wind, use the NWS forecast periods' windSpeed/windDirection.
 
-Surf OUTLOOK row: build it from `swell_forecast_open_meteo` — compare today
-against the next 2–3 days ("SSW swell holding ~3 ft at 13s through Wednesday,
-dropping to 2 ft Thursday") and cite it as the Open-Meteo marine model in the
-source note. It is a model forecast; the buoys stay the source for current
-readings. stormsurf.com is blocked from this sandbox (connect_rejected by the
-egress policy, confirmed 2026-10-27); if the reader allowlists it and a fetch
-succeeds, prefer stormsurf's QuikCAST wording for the outlook and use the
-model as the cross-check. If the forecast field is null, fall back to the
-buoy-to-buoy trend between consecutive conditions.json commits.
+## 🌊 Surf — Sunset Cliffs, rebuilt 2026-12-18 by reader request
+
+**Follow `SURF-FORECASTING.md`.** It supersedes the stored routine prompt's
+🌊 SURF section (Mission Beach / PB, stormsurf as primary source, "data only")
+and the surf rows in its CHANGE 4. In short:
+
+- The section now covers Sunset Cliffs reefs: New Break, Ab, Sub, The Boil.
+- Data comes from `data/surfcast.json`, built by `scripts/surfcast.py` in the
+  same `fetch-conditions.yml` run:
+  - CDIP nearshore model at each reef (two models)
+  - Point Loma South buoy 46232
+  - NWS hourly wind at the Cliffs
+  - La Jolla tides
+  - the NWS Surf Zone Forecast
+- Trigger the workflow on demand when `surfcast.json` is stale, exactly as
+  for conditions.json.
+- The section gets per-spot best windows with computed fit ratings
+  (good/fair/marginal/poor), a 48-hour line and a confidence-rated outlook.
+  No hype words.
+- After the brief, write `surf.json` in the repo root (format in the guide)
+  and commit it with index.html. The reader's SurfTV box reads it.
+- Water temp: in December 2026 the buoys, Scripps Pier and the NWS forecast
+  all read ~70–72°F, so warm readings are real. Use `water.agree` rather than
+  flagging a reading as suspect on your own.
+- stormsurf.com stays blocked from this sandbox, and its text is copyrighted:
+  never copy its wording. Its method is summarised in the guide.
+- The Open-Meteo `swell_forecast_open_meteo` field in conditions.json is now
+  only a fallback if surfcast.json is unavailable.
 
 ## Other standing notes
 
