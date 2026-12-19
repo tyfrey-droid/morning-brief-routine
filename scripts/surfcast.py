@@ -251,7 +251,11 @@ def nws_srf():
         raise RuntimeError("San Diego block not found")
     block = m.group(0)
     issued = re.search(r"\d{3,4} [AP]M P[SD]T \w{3} \w{3} \d{1,2} \d{4}", block)
-    alerts = [a.strip().title() for a in re.findall(r"^\.\.\.(.+?)\.\.\.\s*$", block, re.M)]
+    def _case(a):
+        a = re.sub(r"\b(am|pm|pst|pdt)\b", lambda m: m.group(1).upper(), a.strip().capitalize())
+        return re.sub(r"\b(monday|tuesday|wednesday|thursday|friday|saturday|sunday)\b",
+                      lambda m: m.group(1).capitalize(), a)
+    alerts = [_case(a) for a in re.findall(r"^\.\.\.(.+?)\.\.\.\s*$", block, re.M)]
     periods, cur = [], None
     for line in block.splitlines():
         h = re.match(r"^\.([A-Z][A-Z /]+?)\.\.\.\s*(.*)$", line)
@@ -270,6 +274,10 @@ def nws_srf():
             elif cur.get("_last") == "remarks":
                 pass
             cur["_last"] = key
+        elif line.strip().startswith("&&") or line.strip().lower().startswith("rip current risks"):
+            if cur is not None:
+                cur["_last"] = None
+            cur = None  # end of forecast periods; definitions follow
         elif cur is not None and cur.get("_last") == "remarks" and line.strip() \
                 and not line.startswith("."):
             cur["remarks"] = (cur.get("remarks", "") + " " + line.strip()).strip()
@@ -556,6 +564,7 @@ def build(spots=None, cal=DEFAULT_CAL, now=None, log=print):
             sp_now = {"face": [lo, hi], "face_txt": fmt_range(lo, hi), "words": size_words(mid),
                       "period_s": round(cur["tp"]), "dir_deg": round(cur["dp"]),
                       "dir": compass(cur["dp"]), "wind": wk, "wind_mph": w_mph,
+                      "wind_dir": nearest(wind, now, "dir_txt") if wind else None,
                       "tide_ft": t_ft and round(t_ft, 1), "tide_dir": t_dir,
                       "score": round(sc, 2), "rating": label(sc), "src": cur["src"]}
 
