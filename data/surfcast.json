@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-19T00:08:30.719019+00:00",
+ "generated_utc": "2026-12-19T00:11:31.642875+00:00",
  "location": "Sunset Cliffs, San Diego",
  "calibration": 0.85,
  "buoy": {
@@ -29,11 +29,11 @@
  "nws_srf": {
   "issued": "103 PM PST Fri Dec 18 2026",
   "alerts": [
-   "Observed Tides Are 1.2 To 1.3 Feet Above Astronomical Tide Predictions",
-   "High Surf Advisory Through 9 Am Sunday",
-   "Coastal Flood Advisory From 4 Am Saturday Through 4 Am Tuesday",
-   "Coastal Flood Watch From 4 Am Tuesday Through 3 Pm Thursday",
-   "High Rip Current Risk"
+   "Observed tides are 1.2 to 1.3 feet above astronomical tide predictions",
+   "High surf advisory through 9 AM Sunday",
+   "Coastal flood advisory from 4 AM Saturday through 4 AM Tuesday",
+   "Coastal flood watch from 4 AM Tuesday through 3 PM Thursday",
+   "High rip current risk"
   ],
   "periods": [
    {
@@ -47,7 +47,7 @@
     "label": "Sunday",
     "rip": "High",
     "surf": "4 to 6 feet. Sets to 8 feet",
-    "remarks": "Swell from 270 degrees && Rip Current Risks: * Low Risk - Life threatening rip currents are unlikely but still could occur. * Moderate Risk - Life threatening rip currents are possible. * High Risk - Life threatening rip currents are likely."
+    "remarks": "Swell from 270 degrees"
    }
   ],
   "text": "San Diego County Coastal Areas-\n103 PM PST Fri Dec 18 2026\n\n...OBSERVED TIDES ARE 1.2 TO 1.3 FEET ABOVE ASTRONOMICAL TIDE PREDICTIONS...\n\n...HIGH SURF ADVISORY THROUGH 9 AM SUNDAY...\n...COASTAL FLOOD ADVISORY FROM 4 AM SATURDAY THROUGH 4 AM TUESDAY...\n...COASTAL FLOOD WATCH FROM 4 AM TUESDAY THROUGH 3 PM THURSDAY...\n...HIGH RIP CURRENT RISK...\n\n.THIS AFTERNOON THROUGH SATURDAY...\nRip Current Risk*.............High.\nSurf Height...................4 to 6 feet. Sets to 8 feet.\nThunderstorm Potential........None expected.\nWater Temperature.............67 to 70 degrees.\nAstronomical Tides............\n        La Jolla..............High 5.2 feet (MLLW) 04:43 AM PST.\n                              Low 0.5 feet (MLLW) 12:01 PM PST.\n                              High 3.0 feet (MLLW) 06:05 PM PST.\n                              Low 1.8 feet (MLLW) 10:39 PM PST.\nRemarks.......................Swell from 280 degrees.\n\n.SUNDAY...\nRip Current Risk*.............High.\nSurf Height...................4 to 6 feet. Sets to 8 feet.\nThunderstorm Potential........None expected.\nAstronomical Tides............\n        La Jolla..............High 5.7 feet (MLLW) 05:23 AM PST.\n                              Low -0.2 feet (MLLW) 12:48 PM PST.\n                              High 3.2 feet (MLLW) 07:10 PM PST.\n                              Low 2.0 feet (MLLW) 11:30 PM PST.\nRemarks.......................Swell from 270 degrees.\n\n&&\n\nRip Current Risks:\n* Low Risk - Life threatening rip currents are unlikely but still could occur.\n* Moderate Risk - Life threatening rip currents are possible.\n* High Risk - Life threatening rip currents are likely."
@@ -280,6 +280,7 @@
     "dir": "W",
     "wind": "cross-shore",
     "wind_mph": 10.0,
+    "wind_dir": "N",
     "tide_ft": 2.9,
     "tide_dir": "rising",
     "score": 0.16,
@@ -387,6 +388,7 @@
     "dir": "W",
     "wind": "cross-shore",
     "wind_mph": 10.0,
+    "wind_dir": "N",
     "tide_ft": 2.9,
     "tide_dir": "rising",
     "score": 0.45,
@@ -494,6 +496,7 @@
     "dir": "W",
     "wind": "cross-shore",
     "wind_mph": 10.0,
+    "wind_dir": "N",
     "tide_ft": 2.9,
     "tide_dir": "rising",
     "score": 0.43,
@@ -601,6 +604,7 @@
     "dir": "W",
     "wind": "cross-shore",
     "wind_mph": 10.0,
+    "wind_dir": "N",
     "tide_ft": 2.9,
     "tide_dir": "rising",
     "score": 0.11,
