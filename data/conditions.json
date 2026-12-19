@@ -1,20 +1,20 @@
 {
-  "fetched_at_utc": "2026-12-18T17:54:08Z",
+  "fetched_at_utc": "2026-12-19T00:08:30Z",
   "location": {
     "weather": "La Mesa, CA 91942 (NWS SGX point forecast)",
     "surf": "Mission Beach / Pacific Beach, San Diego"
   },
   "weather": {
-    "updated": "2026-12-18T08:21:36+00:00",
+    "updated": "2026-12-18T20:20:32+00:00",
     "periods": [
       {
-        "name": "Today",
+        "name": "This Afternoon",
         "temperature": 76,
         "temperatureUnit": "F",
-        "windSpeed": "0 to 5 mph",
-        "windDirection": "N",
+        "windSpeed": "5 mph",
+        "windDirection": "NW",
         "shortForecast": "Sunny",
-        "detailedForecast": "Sunny, with a high near 76. North wind 0 to 5 mph.",
+        "detailedForecast": "Sunny, with a high near 76. Northwest wind around 5 mph.",
         "precipChancePct": 0
       },
       {
@@ -32,41 +32,41 @@
         "temperature": 77,
         "temperatureUnit": "F",
         "windSpeed": "0 to 5 mph",
-        "windDirection": "N",
+        "windDirection": "NW",
         "shortForecast": "Sunny",
-        "detailedForecast": "Sunny, with a high near 77. North wind 0 to 5 mph.",
+        "detailedForecast": "Sunny, with a high near 77. Northwest wind 0 to 5 mph.",
         "precipChancePct": 0
       },
       {
         "name": "Saturday Night",
-        "temperature": 52,
+        "temperature": 51,
         "temperatureUnit": "F",
         "windSpeed": "0 to 5 mph",
         "windDirection": "E",
-        "shortForecast": "Clear",
-        "detailedForecast": "Clear, with a low around 52. East wind 0 to 5 mph.",
+        "shortForecast": "Mostly Clear",
+        "detailedForecast": "Mostly clear, with a low around 51. East wind 0 to 5 mph.",
         "precipChancePct": 0
       }
     ]
   },
   "buoy_46258_mission_bay": {
-    "observed_utc": "2026-12-18T16:56Z",
-    "waveHeightFt": 5.6,
-    "dominantPeriodS": 20,
-    "avgPeriodS": 12.3,
-    "meanWaveDirDeg": 280,
-    "waterTempF": 70.9,
-    "waterTempC": 21.6,
+    "observed_utc": "2026-12-18T23:26Z",
+    "waveHeightFt": 4.6,
+    "dominantPeriodS": 17,
+    "avgPeriodS": 11.0,
+    "meanWaveDirDeg": 261,
+    "waterTempF": 71.1,
+    "waterTempC": 21.7,
     "waterTempSuspect": false
   },
   "buoy_46225_torrey_pines": {
-    "observed_utc": "2026-12-18T16:56Z",
-    "waveHeightFt": 6.2,
+    "observed_utc": "2026-12-18T23:26Z",
+    "waveHeightFt": 6.6,
     "dominantPeriodS": 18,
-    "avgPeriodS": 12.7,
-    "meanWaveDirDeg": 281,
-    "waterTempF": 70.3,
-    "waterTempC": 21.3,
+    "avgPeriodS": 12.9,
+    "meanWaveDirDeg": 274,
+    "waterTempF": 70.7,
+    "waterTempC": 21.5,
     "waterTempSuspect": false
   },
   "tides_san_diego_9410170": [
@@ -114,31 +114,31 @@
   "swell_forecast_open_meteo": [
     {
       "date": "2026-12-18",
-      "waveHeightMaxFt": 4.659,
-      "swellHeightMaxFt": 4.265,
+      "waveHeightMaxFt": 4.593,
+      "swellHeightMaxFt": 4.199,
       "swellPeriodMaxS": 16.50,
       "swellDirDeg": 278
     },
     {
       "date": "2026-12-19",
-      "waveHeightMaxFt": 4.462,
+      "waveHeightMaxFt": 4.593,
       "swellHeightMaxFt": 4.199,
-      "swellPeriodMaxS": 12.90,
+      "swellPeriodMaxS": 13.00,
       "swellDirDeg": 279
     },
     {
       "date": "2026-12-20",
-      "waveHeightMaxFt": 4.331,
-      "swellHeightMaxFt": 4.068,
-      "swellPeriodMaxS": 12.35,
+      "waveHeightMaxFt": 4.462,
+      "swellHeightMaxFt": 4.134,
+      "swellPeriodMaxS": 12.40,
       "swellDirDeg": 281
     },
     {
       "date": "2026-12-21",
-      "waveHeightMaxFt": 11.220,
-      "swellHeightMaxFt": 6.955,
-      "swellPeriodMaxS": 11.55,
-      "swellDirDeg": 269
+      "waveHeightMaxFt": 11.089,
+      "swellHeightMaxFt": 7.218,
+      "swellPeriodMaxS": 12.05,
+      "swellDirDeg": 274
     }
   ]
 }
