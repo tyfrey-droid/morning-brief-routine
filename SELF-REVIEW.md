@@ -1714,3 +1714,32 @@ Tweak to try next run: last run's tweak (search software name + version number o
 - Tweak that worked: grepping candidate headline keywords across ALL archives (not just 7 days)
   before writing caught the NTH-50 repeat. Next run: do that grep immediately after shortlisting,
   before spending searches verifying an item that is already dead.
+
+## 2026-12-21 (Mon)
+- Thin/empty: 🔋 EV omitted entirely — no Lightning item of any kind in the window (second issue running), and
+  the only general EV news was Colorado's 2027 state credit and an Australian charger levy, neither big enough
+  for a San Diego reader. 🎒 School ran 1 bullet: both campuses are on break, so the only qualifying item was
+  HTEM's 2027–28 applications opening with a second TK class. ⚓ GW watch: silent — the carrier has been home
+  at Yokosuka since Dec 12 and USNI's Dec 18 item was an all-hands call, which is not a development.
+- Unsure of the bar: the 🧬 Mito bullet (UCL muscle qMRI + 31P-MRS, JNNP, Dec 19). It is a distinct study from
+  the Dec 16 photoacoustic paper — different group, modality, and a 12-month longitudinal design — but it is the
+  second imaging-biomarker item in three issues, so I led on the trial-endpoint angle and stated plainly that fat
+  fraction barely moved in the m.3243A>G group specifically. Also borderline: Resolve 21.2.2 is a maintenance
+  release, carried only because the no-rollback project-library warning is genuinely actionable mid-delivery.
+- Date exclusions worth noting: Claude for Outlook GA (coverage Dec 16, but Anthropic's own changelog dates it
+  Nov 17 — older date wins, so excluded); Resolve 21.2.1's AI Assistant MCP support (Dec 2, 19 days); iOS 27.3
+  (shipped Dec 14 but carried Dec 16).
+- Water temp: RESOLVED. surfcast.json's `water.agree` came back true with buoy 70.5°, Scripps Pier 69.8° and the
+  NWS forecast 69° — so the row published a plain 70°F with the three readings named, no suspect caveat needed.
+  The guide's instruction to trust `water.agree` rather than self-flagging is the right call; drop the
+  climatology-stamp ask from the backlog.
+- Surf: first issue actually built on SURF-FORECASTING.md (Dec 18 still ran the old Mission Beach format). All 17
+  surfcast sources returned ok. Wrote surf.json at the repo root for the SurfTV box — it did not exist before.
+- Egress: cbs8.com and topazlabs.com both fail DNS, so the Topaz release was verified from its own community
+  release post via search rather than a fetched page. Allowlist asks unchanged in priority: app.smore.com first,
+  then cined.com + newsshooter.com, then f150lightningforum.com.
+- Tweak that worked: grepping candidate keywords across ALL archives immediately after shortlisting (not after
+  verifying) caught that the Canon firmware announcement already ran Nov 6, so the bullet was reframed around
+  the Dec 17 ship date and the install caveats instead of re-describing Multi Matrix. Next run: do the same grep
+  on the closing quote's text, not just the author — the QUOTES.md use log is now five weeks stale and I had to
+  reconstruct the rotation from the archives.
