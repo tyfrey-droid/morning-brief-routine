@@ -1,21 +1,21 @@
 {
-  "fetched_at_utc": "2026-12-21T20:19:59Z",
+  "fetched_at_utc": "2026-12-21T20:27:35Z",
   "location": {
     "weather": "La Mesa, CA 91942 (NWS SGX point forecast)",
     "surf": "Mission Beach / Pacific Beach, San Diego"
   },
   "weather": {
-    "updated": "2026-12-21T14:48:47+00:00",
+    "updated": "2026-12-21T20:06:06+00:00",
     "periods": [
       {
-        "name": "Today",
+        "name": "This Afternoon",
         "temperature": 61,
         "temperatureUnit": "F",
-        "windSpeed": "5 to 15 mph",
-        "windDirection": "W",
-        "shortForecast": "Rain Showers",
-        "detailedForecast": "Rain showers. Mostly cloudy, with a high near 61. West wind 5 to 15 mph, with gusts as high as 25 mph. Chance of precipitation is 90%. New rainfall amounts between a tenth and quarter of an inch possible.",
-        "precipChancePct": 89
+        "windSpeed": "10 to 15 mph",
+        "windDirection": "NW",
+        "shortForecast": "Chance Rain Showers",
+        "detailedForecast": "A chance of rain showers. Mostly cloudy, with a high near 61. Northwest wind 10 to 15 mph, with gusts as high as 25 mph. Chance of precipitation is 40%. New rainfall amounts between a tenth and quarter of an inch possible.",
+        "precipChancePct": 39
       },
       {
         "name": "Tonight",
@@ -24,17 +24,17 @@
         "windSpeed": "5 to 10 mph",
         "windDirection": "N",
         "shortForecast": "Chance Rain Showers then Partly Cloudy",
-        "detailedForecast": "A chance of rain showers before 10pm. Partly cloudy, with a low around 41. North wind 5 to 10 mph. Chance of precipitation is 30%. New rainfall amounts less than a tenth of an inch possible.",
-        "precipChancePct": 33
+        "detailedForecast": "A chance of rain showers before 10pm. Partly cloudy, with a low around 41. North wind 5 to 10 mph. Chance of precipitation is 40%. New rainfall amounts less than a tenth of an inch possible.",
+        "precipChancePct": 39
       },
       {
         "name": "Tuesday",
-        "temperature": 59,
+        "temperature": 58,
         "temperatureUnit": "F",
         "windSpeed": "5 to 10 mph",
         "windDirection": "N",
         "shortForecast": "Sunny",
-        "detailedForecast": "Sunny, with a high near 59. North wind 5 to 10 mph.",
+        "detailedForecast": "Sunny, with a high near 58. North wind 5 to 10 mph.",
         "precipChancePct": 0
       },
       {
@@ -43,20 +43,20 @@
         "temperatureUnit": "F",
         "windSpeed": "5 mph",
         "windDirection": "NE",
-        "shortForecast": "Clear",
-        "detailedForecast": "Clear, with a low around 39. Northeast wind around 5 mph.",
+        "shortForecast": "Mostly Clear",
+        "detailedForecast": "Mostly clear, with a low around 39. Northeast wind around 5 mph.",
         "precipChancePct": 0
       }
     ]
   },
   "buoy_46258_mission_bay": {
-    "observed_utc": "2026-12-21T19:26Z",
-    "waveHeightFt": 8.5,
+    "observed_utc": "2026-12-21T19:56Z",
+    "waveHeightFt": 9.2,
     "dominantPeriodS": 7,
-    "avgPeriodS": 6.3,
-    "meanWaveDirDeg": 289,
-    "waterTempF": 70.2,
-    "waterTempC": 21.2,
+    "avgPeriodS": 6.2,
+    "meanWaveDirDeg": 291,
+    "waterTempF": 70.3,
+    "waterTempC": 21.3,
     "waterTempSuspect": false
   },
   "buoy_46225_torrey_pines": {
