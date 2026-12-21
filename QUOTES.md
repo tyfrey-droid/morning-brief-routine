@@ -97,6 +97,19 @@ when Swinton comes up in the rotation, fall through to the next-oldest author.
 
 | Date | Author | Source |
 |------|--------|--------|
+| 2026-12-21 | Chambers | My Utmost for His Highest ("deliberate confidence in the character of God") |
+| 2026-12-18 | MLK | Strength to Love ("darkness cannot drive out darkness") |
+| 2026-12-16 | Augustine | Confessions, Book I ("our heart is restless") |
+| 2026-12-14 | Keller | Walking with God through Pain and Suffering |
+| 2026-12-11 | Swinton | Dementia: Living in the Memories of God |
+| 2026-12-09 | Bonhoeffer | Letters and Papers from Prison ("in the light of what they suffer") |
+| 2026-12-07 | Chambers | My Utmost for His Highest ("life as we overcome") |
+| 2026-12-04 | MLK | Strength to Love ("the cross we bear precedes the crown") |
+| 2026-12-02 | Keller | Prayer: Experiencing Awe and Intimacy with God |
+| 2026-11-30 | MLK | Strength to Love ("courage faces fear") |
+| 2026-11-27 | Swinton | Becoming Friends of Time |
+| 2026-11-25 | Augustine | Confessions, Book X ("late have I loved you") |
+| 2026-11-23 | Bonhoeffer | Life Together ("gives thanks for little things") |
 | 2026-11-11 | Chambers | My Utmost for His Highest ("built for the valley") |
 | 2026-11-09 | MLK | "Suffering and Faith," The Christian Century, 1960 |
 | 2026-10-19 | Bonhoeffer | Letters and Papers from Prison (Christmas Eve 1943) |
