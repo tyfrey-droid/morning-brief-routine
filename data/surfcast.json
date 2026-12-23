@@ -1,18 +1,18 @@
 {
- "generated_utc": "2026-12-23T13:34:02.630286+00:00",
+ "generated_utc": "2026-12-23T17:58:35.230876+00:00",
  "location": "Sunset Cliffs, San Diego",
  "calibration": 0.85,
  "buoy": {
   "station": "46232 Point Loma South",
-  "observed": 1798030560.0,
-  "wave_ft": 6.2339,
-  "swell_ft": 3.281,
-  "swell_s": 11.8,
+  "observed": 1798046760.0,
+  "wave_ft": 4.9215,
+  "swell_ft": 2.6248000000000005,
+  "swell_s": 13.3,
   "swell_dir": "W",
-  "wind_wave_ft": 5.249600000000001,
-  "wind_wave_s": 9.9,
+  "wind_wave_ft": 4.265300000000001,
+  "wind_wave_s": 9.1,
   "steepness": "AVERAGE",
-  "mean_dir": 275.0,
+  "mean_dir": 266.0,
   "swell_share": 0.28,
   "water_f": 69.8,
   "quality": "mixed swell and wind waves"
@@ -21,7 +21,7 @@
   "f": 69,
   "readings": {
    "buoy 46232": 69.8,
-   "Scripps Pier": 68.4,
+   "Scripps Pier": 68.7,
    "NWS forecast": 69.0
   },
   "agree": true
@@ -252,6 +252,11 @@
     "ts": 1798922460.0,
     "ft": 0.098,
     "type": "L"
+   },
+   {
+    "ts": 1798946280.0,
+    "ft": 3.028,
+    "type": "H"
    }
   ]
  },
@@ -264,19 +269,19 @@
    "now": {
     "face": [
      4,
-     7
+     6
     ],
-    "face_txt": "4\u20137 ft",
+    "face_txt": "4\u20136 ft",
     "words": "head high",
     "period_s": 12,
     "dir_deg": 271,
     "dir": "W",
     "wind": "offshore",
     "wind_mph": 5.0,
-    "wind_dir": "E",
-    "tide_ft": 5.7,
-    "tide_dir": "rising",
-    "score": 0.17,
+    "wind_dir": "NE",
+    "tide_ft": 5.0,
+    "tide_dir": "falling",
+    "score": 0.2,
     "rating": "poor",
     "src": "CDIP nowcast"
    },
@@ -287,7 +292,7 @@
      "start": "12p",
      "end": "2p",
      "start_ts": 1798056000.0,
-     "score": 0.75,
+     "score": 0.74,
      "rating": "good",
      "face_txt": "3\u20135 ft",
      "words": "chest high",
@@ -304,7 +309,7 @@
      "start": "1p",
      "end": "3p",
      "start_ts": 1798146000.0,
-     "score": 0.51,
+     "score": 0.52,
      "rating": "fair",
      "face_txt": "2\u20133 ft",
      "words": "waist high",
@@ -358,19 +363,19 @@
    "now": {
     "face": [
      4,
-     7
+     6
     ],
-    "face_txt": "4\u20137 ft",
+    "face_txt": "4\u20136 ft",
     "words": "head high",
     "period_s": 12,
-    "dir_deg": 270,
+    "dir_deg": 271,
     "dir": "W",
     "wind": "offshore",
     "wind_mph": 5.0,
-    "wind_dir": "E",
-    "tide_ft": 5.7,
-    "tide_dir": "rising",
-    "score": 0.2,
+    "wind_dir": "NE",
+    "tide_ft": 5.0,
+    "tide_dir": "falling",
+    "score": 0.17,
     "rating": "poor",
     "src": "CDIP nowcast"
    },
@@ -436,11 +441,11 @@
      "when": "Thu 1p"
     },
     {
-     "ts": 1798405200.0,
+     "ts": 1798394400.0,
      "kind": "new long-period swell",
      "period_s": 17,
      "dir": "W",
-     "when": "Sun 1p"
+     "when": "Sun 10a"
     }
    ]
   },
@@ -452,19 +457,19 @@
    "now": {
     "face": [
      4,
-     7
+     6
     ],
-    "face_txt": "4\u20137 ft",
+    "face_txt": "4\u20136 ft",
     "words": "head high",
     "period_s": 12,
-    "dir_deg": 270,
+    "dir_deg": 271,
     "dir": "W",
     "wind": "offshore",
     "wind_mph": 5.0,
-    "wind_dir": "E",
-    "tide_ft": 5.7,
-    "tide_dir": "rising",
-    "score": 0.2,
+    "wind_dir": "NE",
+    "tide_ft": 5.0,
+    "tide_dir": "falling",
+    "score": 0.17,
     "rating": "poor",
     "src": "CDIP nowcast"
    },
@@ -530,11 +535,11 @@
      "when": "Thu 1p"
     },
     {
-     "ts": 1798405200.0,
+     "ts": 1798394400.0,
      "kind": "new long-period swell",
      "period_s": 17,
      "dir": "W",
-     "when": "Sun 1p"
+     "when": "Sun 10a"
     }
    ]
   },
@@ -546,19 +551,19 @@
    "now": {
     "face": [
      4,
-     7
+     6
     ],
-    "face_txt": "4\u20137 ft",
-    "words": "head high",
+    "face_txt": "4\u20136 ft",
+    "words": "chest high",
     "period_s": 12,
     "dir_deg": 269,
     "dir": "W",
     "wind": "offshore",
     "wind_mph": 5.0,
-    "wind_dir": "E",
-    "tide_ft": 5.7,
-    "tide_dir": "rising",
-    "score": 0.05,
+    "wind_dir": "NE",
+    "tide_ft": 5.0,
+    "tide_dir": "falling",
+    "score": 0.04,
     "rating": "poor",
     "src": "CDIP nowcast"
    },
@@ -622,13 +627,6 @@
      "period_s": 18,
      "dir": "W",
      "when": "Thu 10a"
-    },
-    {
-     "ts": 1798405200.0,
-     "kind": "new long-period swell",
-     "period_s": 17,
-     "dir": "W",
-     "when": "Sun 1p"
     }
    ]
   }
@@ -639,10 +637,10 @@
    "day": "Today",
    "lo": 4,
    "hi": 6,
-   "words": "head high",
+   "words": "chest high",
    "period_s": 11,
    "dir": "W",
-   "models_spread": 0.59,
+   "models_spread": 0.61,
    "confidence": "medium"
   },
   {
@@ -653,7 +651,7 @@
    "words": "waist high",
    "period_s": 20,
    "dir": "W",
-   "models_spread": 0.6,
+   "models_spread": 0.61,
    "confidence": "medium"
   },
   {
@@ -664,7 +662,7 @@
    "words": "head high",
    "period_s": 13,
    "dir": "W",
-   "models_spread": 0.24,
+   "models_spread": 0.22,
    "confidence": "high"
   },
   {
@@ -675,18 +673,18 @@
    "words": "overhead",
    "period_s": 17,
    "dir": "W",
-   "models_spread": 0.18,
+   "models_spread": 0.17,
    "confidence": "medium"
   },
   {
    "date": "2026-12-27",
    "day": "Sun",
-   "lo": 5,
-   "hi": 8,
+   "lo": 6,
+   "hi": 9,
    "words": "overhead",
    "period_s": 15,
    "dir": "W",
-   "models_spread": 0.19,
+   "models_spread": 0.21,
    "confidence": "medium"
   },
   {
@@ -695,30 +693,24 @@
    "lo": 5,
    "hi": 8,
    "words": "overhead",
-   "period_s": 13,
+   "period_s": 14,
    "dir": "W",
-   "models_spread": 0.19,
+   "models_spread": 0.2,
    "confidence": "medium"
   },
   {
    "date": "2026-12-29",
    "day": "Tue",
-   "lo": 6,
+   "lo": 7,
    "hi": 10,
    "words": "well overhead",
-   "period_s": 13,
+   "period_s": 14,
    "dir": "W",
-   "models_spread": 0.5,
+   "models_spread": 0.15,
    "confidence": "low"
   }
  ],
  "dawn_wind": [
-  {
-   "day": "Wed",
-   "mph": 5.0,
-   "dir": "E",
-   "kind": "offshore"
-  },
   {
    "day": "Thu",
    "mph": 5.0,
