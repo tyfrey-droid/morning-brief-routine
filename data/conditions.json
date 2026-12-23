@@ -1,5 +1,5 @@
 {
-  "fetched_at_utc": "2026-12-23T18:59:48Z",
+  "fetched_at_utc": "2026-12-23T19:19:37Z",
   "location": {
     "weather": "La Mesa, CA 91942 (NWS SGX point forecast)",
     "surf": "Mission Beach / Pacific Beach, San Diego"
@@ -50,20 +50,20 @@
     ]
   },
   "buoy_46258_mission_bay": {
-    "observed_utc": "2026-12-23T18:26Z",
+    "observed_utc": "2026-12-23T18:56Z",
     "waveHeightFt": 3.9,
     "dominantPeriodS": 13,
-    "avgPeriodS": 6.6,
-    "meanWaveDirDeg": 266,
+    "avgPeriodS": 6.5,
+    "meanWaveDirDeg": 267,
     "waterTempF": 70.0,
     "waterTempC": 21.1,
     "waterTempSuspect": false
   },
   "buoy_46225_torrey_pines": {
-    "observed_utc": "2026-12-23T18:26Z",
-    "waveHeightFt": 4.3,
-    "dominantPeriodS": 13,
-    "avgPeriodS": 7.5,
+    "observed_utc": "2026-12-23T18:56Z",
+    "waveHeightFt": 3.9,
+    "dominantPeriodS": 11,
+    "avgPeriodS": 7.7,
     "meanWaveDirDeg": 277,
     "waterTempF": 69.6,
     "waterTempC": 20.9,
