@@ -1743,3 +1743,27 @@ Tweak to try next run: last run's tweak (search software name + version number o
   the Dec 17 ship date and the install caveats instead of re-describing Multi Matrix. Next run: do the same grep
   on the closing quote's text, not just the author — the QUOTES.md use log is now five weeks stale and I had to
   reconstruct the rotation from the archives.
+
+## 2026-12-23 (Wed)
+- Thin/empty: 🧬 Mito omitted (PubMed's only in-window m.3243A>G hit was an iPSC-line resource paper, Dec 9 — no
+  mechanism or therapy; the JNNP qMRI study already ran Dec 21). 🎒 School omitted — both campuses are on winter
+  break and the Gmail allowlist query returned zero threads since Dec 21, which is the correct empty, not a failure.
+  🔋 ran at one bullet: no Lightning item in the window beyond the November sales print, and every charging story
+  (GM Energy Pass, IONNA) had already been carried. ⚓ GW watch silent — USNI's Dec 21 tracker still has her in
+  port at Yokosuka, which is a restatement, not a development.
+- Unsure of the bar: the two-patents Gear bullet. Patents are not products and I nearly cut it, but Gear was down
+  to three real releases and both filings point at concrete shooting problems, so it ran with the caveat stated
+  twice. Also borderline: the DUI/nitrous grant in San Diego — a $770K grant is small, but the nitrous angle is
+  the actual news and the section was otherwise all coastal.
+- Date exclusions: Imagen Video's "out of beta" AI color grading (No Film School framed it as new, but the launch
+  was NAB 2026 in April — excluded); Sony RIALTO 65 (Oct 29); GM Energy Pass + Red E (Dec 17, carried Dec 18);
+  used-Lightning price data (~$50K, Edmunds via October coverage — older than 14 days, so the EV bullet ran
+  without it).
+- Sourcing friction: Reuters, AP, BBC, The Guardian, DW, Politico, Ars Technica, The Verge, reddit.com and the
+  Union-Tribune are all refused to the search user agent, and direct fetch failed DNS on espn.com, nba.com,
+  pbs.org, kpbs.org, provideocoalition.com, ymcinema.com and nofilmschool.com. Every wire-service fact this issue
+  therefore came through Al Jazeera, France 24, Euronews, Kyiv Independent, NPR, CNBC, Roll Call or The Hill.
+  The Pour Over cross-check could not be run at all — searching it returns coffee publications.
+- Tweak that worked: grepping the archives for candidate keywords before verifying caught that the GM charging
+  story and the Hasselblad lens were already carried. Next run: build the consensus table while gathering rather
+  than at write-up time — reconstructing which outlets carried the truce story cost a second pass.
