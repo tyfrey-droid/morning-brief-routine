@@ -1,18 +1,18 @@
 {
- "generated_utc": "2026-12-23T18:14:19.133959+00:00",
+ "generated_utc": "2026-12-23T18:59:48.914242+00:00",
  "location": "Sunset Cliffs, San Diego",
  "calibration": 0.85,
  "buoy": {
   "station": "46232 Point Loma South",
-  "observed": 1798046760.0,
+  "observed": 1798050360.0,
   "wave_ft": 4.9215,
   "swell_ft": 2.6248000000000005,
   "swell_s": 13.3,
   "swell_dir": "W",
-  "wind_wave_ft": 4.265300000000001,
-  "wind_wave_s": 9.1,
+  "wind_wave_ft": 3.9372,
+  "wind_wave_s": 8.3,
   "steepness": "AVERAGE",
-  "mean_dir": 266.0,
+  "mean_dir": 271.0,
   "swell_share": 0.28,
   "water_f": 69.8,
   "quality": "mixed swell and wind waves"
@@ -21,7 +21,7 @@
   "f": 69,
   "readings": {
    "buoy 46232": 69.8,
-   "Scripps Pier": 68.7,
+   "Scripps Pier": 69.1,
    "NWS forecast": 69.0
   },
   "agree": true
@@ -53,11 +53,6 @@
  "tides": {
   "station": "9410230 La Jolla (Scripps Pier)",
   "hilo": [
-   {
-    "ts": 1798040160.0,
-    "ft": 7.0,
-    "type": "H"
-   },
    {
     "ts": 1798066920.0,
     "ft": -1.803,
@@ -279,7 +274,7 @@
     "wind": "offshore",
     "wind_mph": 5.0,
     "wind_dir": "NE",
-    "tide_ft": 4.5,
+    "tide_ft": 3.2,
     "tide_dir": "falling",
     "score": 0.2,
     "rating": "poor",
@@ -373,10 +368,10 @@
     "wind": "offshore",
     "wind_mph": 5.0,
     "wind_dir": "NE",
-    "tide_ft": 4.5,
+    "tide_ft": 3.2,
     "tide_dir": "falling",
-    "score": 0.17,
-    "rating": "poor",
+    "score": 0.73,
+    "rating": "good",
     "src": "CDIP nowcast"
    },
    "best_windows": [
@@ -467,10 +462,10 @@
     "wind": "offshore",
     "wind_mph": 5.0,
     "wind_dir": "NE",
-    "tide_ft": 4.5,
+    "tide_ft": 3.2,
     "tide_dir": "falling",
-    "score": 0.17,
-    "rating": "poor",
+    "score": 0.73,
+    "rating": "good",
     "src": "CDIP nowcast"
    },
    "best_windows": [
@@ -561,9 +556,9 @@
     "wind": "offshore",
     "wind_mph": 5.0,
     "wind_dir": "NE",
-    "tide_ft": 4.5,
+    "tide_ft": 3.2,
     "tide_dir": "falling",
-    "score": 0.04,
+    "score": 0.18,
     "rating": "poor",
     "src": "CDIP nowcast"
    },
