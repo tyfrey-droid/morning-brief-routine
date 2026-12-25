@@ -1,144 +1,144 @@
 {
-  "fetched_at_utc": "2026-12-23T19:19:37Z",
+  "fetched_at_utc": "2026-12-25T13:34:07Z",
   "location": {
     "weather": "La Mesa, CA 91942 (NWS SGX point forecast)",
     "surf": "Mission Beach / Pacific Beach, San Diego"
   },
   "weather": {
-    "updated": "2026-12-23T12:01:40+00:00",
+    "updated": "2026-12-25T08:38:47+00:00",
     "periods": [
       {
-        "name": "Today",
-        "temperature": 62,
+        "name": "Overnight",
+        "temperature": 43,
+        "temperatureUnit": "F",
+        "windSpeed": "5 mph",
+        "windDirection": "NE",
+        "shortForecast": "Clear",
+        "detailedForecast": "Clear, with a low around 43. Northeast wind around 5 mph.",
+        "precipChancePct": 0
+      },
+      {
+        "name": "Christmas Day",
+        "temperature": 64,
         "temperatureUnit": "F",
         "windSpeed": "5 to 10 mph",
         "windDirection": "N",
         "shortForecast": "Sunny",
-        "detailedForecast": "Sunny, with a high near 62. North wind 5 to 10 mph.",
+        "detailedForecast": "Sunny, with a high near 64. North wind 5 to 10 mph.",
         "precipChancePct": 0
       },
       {
-        "name": "Tonight",
-        "temperature": 37,
+        "name": "Friday Night",
+        "temperature": 43,
         "temperatureUnit": "F",
         "windSpeed": "5 mph",
         "windDirection": "NE",
-        "shortForecast": "Mostly Clear",
-        "detailedForecast": "Mostly clear, with a low around 37. Northeast wind around 5 mph.",
+        "shortForecast": "Clear",
+        "detailedForecast": "Clear, with a low around 43. Northeast wind around 5 mph.",
         "precipChancePct": 0
       },
       {
-        "name": "Thursday",
-        "temperature": 64,
+        "name": "Saturday",
+        "temperature": 70,
         "temperatureUnit": "F",
         "windSpeed": "0 to 5 mph",
-        "windDirection": "N",
-        "shortForecast": "Mostly Sunny",
-        "detailedForecast": "Mostly sunny, with a high near 64. North wind 0 to 5 mph.",
-        "precipChancePct": 0
-      },
-      {
-        "name": "Thursday Night",
-        "temperature": 42,
-        "temperatureUnit": "F",
-        "windSpeed": "5 mph",
-        "windDirection": "NE",
-        "shortForecast": "Mostly Clear",
-        "detailedForecast": "Mostly clear, with a low around 42. Northeast wind around 5 mph.",
+        "windDirection": "W",
+        "shortForecast": "Sunny",
+        "detailedForecast": "Sunny, with a high near 70. West wind 0 to 5 mph.",
         "precipChancePct": 0
       }
     ]
   },
   "buoy_46258_mission_bay": {
-    "observed_utc": "2026-12-23T18:56Z",
-    "waveHeightFt": 3.9,
-    "dominantPeriodS": 13,
-    "avgPeriodS": 6.5,
-    "meanWaveDirDeg": 267,
-    "waterTempF": 70.0,
-    "waterTempC": 21.1,
-    "waterTempSuspect": false
-  },
-  "buoy_46225_torrey_pines": {
-    "observed_utc": "2026-12-23T18:56Z",
-    "waveHeightFt": 3.9,
-    "dominantPeriodS": 11,
-    "avgPeriodS": 7.7,
-    "meanWaveDirDeg": 277,
+    "observed_utc": "2026-12-25T12:56Z",
+    "waveHeightFt": 3.0,
+    "dominantPeriodS": 18,
+    "avgPeriodS": 7.5,
+    "meanWaveDirDeg": 281,
     "waterTempF": 69.6,
     "waterTempC": 20.9,
     "waterTempSuspect": false
   },
+  "buoy_46225_torrey_pines": {
+    "observed_utc": "2026-12-25T12:56Z",
+    "waveHeightFt": 2.6,
+    "dominantPeriodS": 18,
+    "avgPeriodS": 8.8,
+    "meanWaveDirDeg": 277,
+    "waterTempF": 69.3,
+    "waterTempC": 20.7,
+    "waterTempSuspect": false
+  },
   "tides_san_diego_9410170": [
     {
-      "time_pt": "2026-12-23 01:19",
+      "time_pt": "2026-12-25 02:59",
       "type": "Low",
-      "heightFt": 2.119
+      "heightFt": 2.004
     },
     {
-      "time_pt": "2026-12-23 07:42",
+      "time_pt": "2026-12-25 09:17",
       "type": "High",
-      "heightFt": 7.463
+      "heightFt": 7.399
     },
     {
-      "time_pt": "2026-12-23 15:05",
+      "time_pt": "2026-12-25 16:36",
       "type": "Low",
-      "heightFt": -1.808
+      "heightFt": -1.707
     },
     {
-      "time_pt": "2026-12-23 21:30",
+      "time_pt": "2026-12-25 23:05",
       "type": "High",
-      "heightFt": 4.083
+      "heightFt": 4.259
     },
     {
-      "time_pt": "2026-12-24 02:09",
+      "time_pt": "2026-12-26 03:53",
       "type": "Low",
-      "heightFt": 2.054
+      "heightFt": 2.008
     },
     {
-      "time_pt": "2026-12-24 08:29",
+      "time_pt": "2026-12-26 10:06",
       "type": "High",
-      "heightFt": 7.559
+      "heightFt": 6.965
     },
     {
-      "time_pt": "2026-12-24 15:50",
+      "time_pt": "2026-12-26 17:22",
       "type": "Low",
-      "heightFt": -1.878
+      "heightFt": -1.33
     },
     {
-      "time_pt": "2026-12-24 22:17",
+      "time_pt": "2026-12-26 23:55",
       "type": "High",
-      "heightFt": 4.172
+      "heightFt": 4.372
     }
   ],
   "swell_forecast_open_meteo": [
     {
-      "date": "2026-12-23",
-      "waveHeightMaxFt": 5.315,
-      "swellHeightMaxFt": 4.134,
-      "swellPeriodMaxS": 8.55,
-      "swellDirDeg": 270
-    },
-    {
-      "date": "2026-12-24",
-      "waveHeightMaxFt": 2.559,
-      "swellHeightMaxFt": 2.165,
-      "swellPeriodMaxS": 16.15,
-      "swellDirDeg": 281
-    },
-    {
       "date": "2026-12-25",
       "waveHeightMaxFt": 3.675,
-      "swellHeightMaxFt": 2.822,
-      "swellPeriodMaxS": 15.85,
-      "swellDirDeg": 286
+      "swellHeightMaxFt": 2.756,
+      "swellPeriodMaxS": 14.40,
+      "swellDirDeg": 285
     },
     {
       "date": "2026-12-26",
-      "waveHeightMaxFt": 3.937,
-      "swellHeightMaxFt": 3.609,
+      "waveHeightMaxFt": 3.871,
+      "swellHeightMaxFt": 3.412,
+      "swellPeriodMaxS": 12.85,
+      "swellDirDeg": 278
+    },
+    {
+      "date": "2026-12-27",
+      "waveHeightMaxFt": 5.052,
+      "swellHeightMaxFt": 4.856,
       "swellPeriodMaxS": 12.35,
-      "swellDirDeg": 280
+      "swellDirDeg": 278
+    },
+    {
+      "date": "2026-12-28",
+      "waveHeightMaxFt": 5.052,
+      "swellHeightMaxFt": 4.790,
+      "swellPeriodMaxS": 10.40,
+      "swellDirDeg": 273
     }
   ]
 }
