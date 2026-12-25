@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-25T18:43:48.300378+00:00",
+ "generated_utc": "2026-12-25T19:02:34.043353+00:00",
  "location": "Sunset Cliffs, San Diego",
  "calibration": 0.85,
  "buoy": {
@@ -14,14 +14,14 @@
   "steepness": "SWELL",
   "mean_dir": 274.0,
   "swell_share": 0.84,
-  "water_f": 69.3,
+  "water_f": 69.4,
   "quality": "clean groundswell"
  },
  "water": {
   "f": 69,
   "readings": {
-   "buoy 46232": 69.3,
-   "Scripps Pier": 68.9,
+   "buoy 46232": 69.4,
+   "Scripps Pier": 69.1,
    "NWS forecast": 69.0
   },
   "agree": true
@@ -264,413 +264,27 @@
  "spots": [
   {
    "name": "New Break",
-   "mop": "D0308",
-   "note": "Right over a shallow ledge; wants real size, low tide on the drop",
-   "shore_normal": 264.53,
-   "now": {
-    "face": [
-     3,
-     5
-    ],
-    "face_txt": "3\u20135 ft",
-    "words": "chest high",
-    "period_s": 17,
-    "dir_deg": 270,
-    "dir": "W",
-    "wind": "cross-shore",
-    "wind_mph": 5.0,
-    "wind_dir": "N",
-    "tide_ft": 6.0,
-    "tide_dir": "falling",
-    "score": 0.14,
-    "rating": "poor",
-    "src": "CDIP nowcast"
-   },
-   "best_windows": [
-    {
-     "date": "2026-12-25",
-     "day": "Fri",
-     "start": "2p",
-     "end": "3p",
-     "start_ts": 1798236000.0,
-     "score": 0.8,
-     "rating": "good",
-     "face_txt": "4\u20136 ft",
-     "words": "head high",
-     "period_s": 17,
-     "dir": "W",
-     "wind": "light NW (kelp-groomed)",
-     "wind_mph": 10.0,
-     "tide_ft": 0.6,
-     "tide_dir": "falling"
-    },
-    {
-     "date": "2026-12-26",
-     "day": "Sat",
-     "start": "2p",
-     "end": "4p",
-     "start_ts": 1798322400.0,
-     "score": 0.8,
-     "rating": "good",
-     "face_txt": "4\u20137 ft",
-     "words": "head high",
-     "period_s": 17,
-     "dir": "W",
-     "wind": "light NW (kelp-groomed)",
-     "wind_mph": 10.0,
-     "tide_ft": 0.4,
-     "tide_dir": "falling"
-    },
-    {
-     "date": "2026-12-27",
-     "day": "Sun",
-     "start": "3p",
-     "end": "5p",
-     "start_ts": 1798412400.0,
-     "score": 0.8,
-     "rating": "good",
-     "face_txt": "5\u20138 ft",
-     "words": "overhead",
-     "period_s": 15,
-     "dir": "W",
-     "wind": "light NW (kelp-groomed)",
-     "wind_mph": 10.0,
-     "tide_ft": 1.8,
-     "tide_dir": "falling"
-    }
-   ],
-   "events": [
-    {
-     "ts": 1798286400.0,
-     "kind": "new long-period swell",
-     "period_s": 17,
-     "dir": "W",
-     "when": "Sat 4a"
-    }
-   ]
+   "error": "no model data"
   },
   {
    "name": "Ab",
-   "mop": "D0311",
-   "note": "Mostly lefts; mid tide rising; low tide can section",
-   "shore_normal": 273.93,
-   "now": {
-    "face": [
-     3,
-     5
-    ],
-    "face_txt": "3\u20135 ft",
-    "words": "chest high",
-    "period_s": 17,
-    "dir_deg": 268,
-    "dir": "W",
-    "wind": "cross-shore",
-    "wind_mph": 5.0,
-    "wind_dir": "N",
-    "tide_ft": 6.0,
-    "tide_dir": "falling",
-    "score": 0.12,
-    "rating": "poor",
-    "src": "CDIP nowcast"
-   },
-   "best_windows": [
-    {
-     "date": "2026-12-25",
-     "day": "Fri",
-     "start": "1p",
-     "end": "3p",
-     "start_ts": 1798232400.0,
-     "score": 0.26,
-     "rating": "marginal",
-     "face_txt": "4\u20136 ft",
-     "words": "head high",
-     "period_s": 17,
-     "dir": "W",
-     "wind": "onshore",
-     "wind_mph": 10.0,
-     "tide_ft": 2.4,
-     "tide_dir": "falling"
-    },
-    {
-     "date": "2026-12-26",
-     "day": "Sat",
-     "start": "1p",
-     "end": "4p",
-     "start_ts": 1798318800.0,
-     "score": 0.26,
-     "rating": "marginal",
-     "face_txt": "4\u20137 ft",
-     "words": "head high",
-     "period_s": 15,
-     "dir": "W",
-     "wind": "onshore",
-     "wind_mph": 10.0,
-     "tide_ft": 2.0,
-     "tide_dir": "falling"
-    },
-    {
-     "date": "2026-12-27",
-     "day": "Sun",
-     "start": "7a",
-     "end": "8a",
-     "start_ts": 1798383600.0,
-     "score": 0.97,
-     "rating": "good",
-     "face_txt": "5\u20137 ft",
-     "words": "overhead",
-     "period_s": 17,
-     "dir": "W",
-     "wind": "offshore",
-     "wind_mph": 5.0,
-     "tide_ft": 3.1,
-     "tide_dir": "rising"
-    }
-   ],
-   "events": []
+   "error": "no model data"
   },
   {
    "name": "Sub",
-   "mop": "D0312",
-   "note": "Right plus the Bowl left inside; mid tide rising",
-   "shore_normal": 267.63,
-   "now": {
-    "face": [
-     3,
-     5
-    ],
-    "face_txt": "3\u20135 ft",
-    "words": "chest high",
-    "period_s": 17,
-    "dir_deg": 268,
-    "dir": "W",
-    "wind": "cross-shore",
-    "wind_mph": 5.0,
-    "wind_dir": "N",
-    "tide_ft": 6.0,
-    "tide_dir": "falling",
-    "score": 0.12,
-    "rating": "poor",
-    "src": "CDIP nowcast"
-   },
-   "best_windows": [
-    {
-     "date": "2026-12-25",
-     "day": "Fri",
-     "start": "1p",
-     "end": "3p",
-     "start_ts": 1798232400.0,
-     "score": 0.26,
-     "rating": "marginal",
-     "face_txt": "4\u20136 ft",
-     "words": "head high",
-     "period_s": 17,
-     "dir": "W",
-     "wind": "onshore",
-     "wind_mph": 10.0,
-     "tide_ft": 2.4,
-     "tide_dir": "falling"
-    },
-    {
-     "date": "2026-12-26",
-     "day": "Sat",
-     "start": "1p",
-     "end": "4p",
-     "start_ts": 1798318800.0,
-     "score": 0.26,
-     "rating": "marginal",
-     "face_txt": "4\u20137 ft",
-     "words": "head high",
-     "period_s": 15,
-     "dir": "W",
-     "wind": "onshore",
-     "wind_mph": 10.0,
-     "tide_ft": 2.0,
-     "tide_dir": "falling"
-    },
-    {
-     "date": "2026-12-27",
-     "day": "Sun",
-     "start": "7a",
-     "end": "8a",
-     "start_ts": 1798383600.0,
-     "score": 0.97,
-     "rating": "good",
-     "face_txt": "5\u20137 ft",
-     "words": "overhead",
-     "period_s": 17,
-     "dir": "W",
-     "wind": "offshore",
-     "wind_mph": 5.0,
-     "tide_ft": 3.1,
-     "tide_dir": "rising"
-    }
-   ],
-   "events": []
+   "error": "no model data"
   },
   {
    "name": "The Boil",
-   "mop": "D0318",
-   "note": "Novelty wave at the south end of Garbage; summer south swells, rising tide",
-   "shore_normal": 267.0,
-   "now": {
-    "face": [
-     3,
-     5
-    ],
-    "face_txt": "3\u20135 ft",
-    "words": "chest high",
-    "period_s": 17,
-    "dir_deg": 266,
-    "dir": "W",
-    "wind": "cross-shore",
-    "wind_mph": 5.0,
-    "wind_dir": "N",
-    "tide_ft": 6.0,
-    "tide_dir": "falling",
-    "score": 0.03,
-    "rating": "poor",
-    "src": "CDIP nowcast"
-   },
-   "best_windows": [
-    {
-     "date": "2026-12-25",
-     "day": "Fri",
-     "start": "11a",
-     "end": "5p",
-     "start_ts": 1798225200.0,
-     "score": 0.06,
-     "rating": "poor",
-     "face_txt": "4\u20136 ft",
-     "words": "chest high",
-     "period_s": 14,
-     "dir": "W",
-     "wind": "onshore",
-     "wind_mph": 10.0,
-     "tide_ft": 2.4,
-     "tide_dir": "falling"
-    },
-    {
-     "date": "2026-12-26",
-     "day": "Sat",
-     "start": "7a",
-     "end": "5p",
-     "start_ts": 1798297200.0,
-     "score": 0.06,
-     "rating": "poor",
-     "face_txt": "4\u20137 ft",
-     "words": "head high",
-     "period_s": 15,
-     "dir": "W",
-     "wind": "onshore",
-     "wind_mph": 10.0,
-     "tide_ft": 2.0,
-     "tide_dir": "falling"
-    },
-    {
-     "date": "2026-12-27",
-     "day": "Sun",
-     "start": "7a",
-     "end": "8a",
-     "start_ts": 1798383600.0,
-     "score": 0.24,
-     "rating": "poor",
-     "face_txt": "4\u20137 ft",
-     "words": "overhead",
-     "period_s": 17,
-     "dir": "W",
-     "wind": "offshore",
-     "wind_mph": 5.0,
-     "tide_ft": 3.1,
-     "tide_dir": "rising"
-    }
-   ],
-   "events": []
+   "error": "no model data"
   }
  ],
- "outlook": [
-  {
-   "date": "2026-12-25",
-   "day": "Today",
-   "lo": 4,
-   "hi": 6,
-   "words": "head high",
-   "period_s": 17,
-   "dir": "W",
-   "models_spread": 0.06,
-   "confidence": "high"
-  },
-  {
-   "date": "2026-12-26",
-   "day": "Sat",
-   "lo": 4,
-   "hi": 7,
-   "words": "overhead",
-   "period_s": 17,
-   "dir": "W",
-   "models_spread": 0.19,
-   "confidence": "high"
-  },
-  {
-   "date": "2026-12-27",
-   "day": "Sun",
-   "lo": 5,
-   "hi": 8,
-   "words": "overhead",
-   "period_s": 15,
-   "dir": "W",
-   "models_spread": 0.15,
-   "confidence": "high"
-  },
-  {
-   "date": "2026-12-28",
-   "day": "Mon",
-   "lo": 6,
-   "hi": 9,
-   "words": "overhead",
-   "period_s": 14,
-   "dir": "W",
-   "models_spread": 0.14,
-   "confidence": "medium"
-  },
-  {
-   "date": "2026-12-29",
-   "day": "Tue",
-   "lo": 7,
-   "hi": 11,
-   "words": "well overhead",
-   "period_s": 14,
-   "dir": "W",
-   "models_spread": 0.17,
-   "confidence": "medium"
-  },
-  {
-   "date": "2026-12-30",
-   "day": "Wed",
-   "lo": 6,
-   "hi": 10,
-   "words": "well overhead",
-   "period_s": 14,
-   "dir": "W",
-   "models_spread": 0.36,
-   "confidence": "low"
-  },
-  {
-   "date": "2026-12-31",
-   "day": "Thu",
-   "lo": 7,
-   "hi": 11,
-   "words": "well overhead",
-   "period_s": 15,
-   "dir": "W",
-   "models_spread": 0.42,
-   "confidence": "low"
-  }
- ],
+ "outlook": [],
  "dawn_wind": [
   {
    "day": "Sat",
    "mph": 5.0,
-   "dir": "E",
+   "dir": "NE",
    "kind": "offshore"
   },
   {
@@ -700,17 +314,17 @@
   "tides_9410230": "ok",
   "nws_srf": "ok",
   "water_9410230": "ok",
-  "mop_D0308_gfs": "ok",
-  "mop_D0308_ecmwf": "ok",
-  "mop_D0308_nowcast": "ok",
-  "mop_D0311_gfs": "ok",
-  "mop_D0311_ecmwf": "ok",
-  "mop_D0311_nowcast": "ok",
-  "mop_D0312_gfs": "ok",
-  "mop_D0312_ecmwf": "ok",
-  "mop_D0312_nowcast": "ok",
-  "mop_D0318_gfs": "ok",
-  "mop_D0318_ecmwf": "ok",
-  "mop_D0318_nowcast": "ok"
+  "mop_D0308_gfs": "failed: https://thredds.cdip.ucsd.edu/thredds/dodsC/cdip/model/MOP_alongshore/D0308_forecast.nc.ascii: HTTP Error 403: Forbidden",
+  "mop_D0308_ecmwf": "failed: https://thredds.cdip.ucsd.edu/thredds/dodsC/cdip/model/MOP_alongshore/D0308_ecmwf_fc.nc.ascii: HTTP Error 403: Forbidden",
+  "mop_D0308_nowcast": "failed: https://thredds.cdip.ucsd.edu/thredds/dodsC/cdip/model/MOP_alongshore/D0308_nowcast.nc.dds: HTTP Error 403: Forbidden",
+  "mop_D0311_gfs": "failed: https://thredds.cdip.ucsd.edu/thredds/dodsC/cdip/model/MOP_alongshore/D0311_forecast.nc.ascii: HTTP Error 403: Forbidden",
+  "mop_D0311_ecmwf": "failed: https://thredds.cdip.ucsd.edu/thredds/dodsC/cdip/model/MOP_alongshore/D0311_ecmwf_fc.nc.ascii: HTTP Error 403: Forbidden",
+  "mop_D0311_nowcast": "failed: https://thredds.cdip.ucsd.edu/thredds/dodsC/cdip/model/MOP_alongshore/D0311_nowcast.nc.dds: HTTP Error 403: Forbidden",
+  "mop_D0312_gfs": "failed: https://thredds.cdip.ucsd.edu/thredds/dodsC/cdip/model/MOP_alongshore/D0312_forecast.nc.ascii: HTTP Error 403: Forbidden",
+  "mop_D0312_ecmwf": "failed: https://thredds.cdip.ucsd.edu/thredds/dodsC/cdip/model/MOP_alongshore/D0312_ecmwf_fc.nc.ascii: HTTP Error 403: Forbidden",
+  "mop_D0312_nowcast": "failed: https://thredds.cdip.ucsd.edu/thredds/dodsC/cdip/model/MOP_alongshore/D0312_nowcast.nc.dds: HTTP Error 403: Forbidden",
+  "mop_D0318_gfs": "failed: https://thredds.cdip.ucsd.edu/thredds/dodsC/cdip/model/MOP_alongshore/D0318_forecast.nc.ascii: HTTP Error 403: Forbidden",
+  "mop_D0318_ecmwf": "failed: https://thredds.cdip.ucsd.edu/thredds/dodsC/cdip/model/MOP_alongshore/D0318_ecmwf_fc.nc.ascii: HTTP Error 403: Forbidden",
+  "mop_D0318_nowcast": "failed: https://thredds.cdip.ucsd.edu/thredds/dodsC/cdip/model/MOP_alongshore/D0318_nowcast.nc.dds: HTTP Error 403: Forbidden"
  }
 }
