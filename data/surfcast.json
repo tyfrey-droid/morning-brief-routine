@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-28T21:35:40.137009+00:00",
+ "generated_utc": "2026-12-28T21:42:23.286792+00:00",
  "location": "Sunset Cliffs, San Diego",
  "calibration": 0.85,
  "buoy": {
@@ -375,7 +375,7 @@
     "wind_dir": "SW",
     "tide_ft": 4.2,
     "tide_dir": "falling",
-    "score": 0.05,
+    "score": 0.06,
     "rating": "poor",
     "src": "CDIP nowcast"
    },
@@ -469,7 +469,7 @@
     "wind_dir": "SW",
     "tide_ft": 4.2,
     "tide_dir": "falling",
-    "score": 0.05,
+    "score": 0.06,
     "rating": "poor",
     "src": "CDIP nowcast"
    },
