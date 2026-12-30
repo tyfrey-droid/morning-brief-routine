@@ -1,27 +1,26 @@
 {
- "generated_utc": "2026-12-30T19:33:08.797688+00:00",
+ "generated_utc": "2026-12-30T19:55:04.041312+00:00",
  "location": "Sunset Cliffs, San Diego",
  "calibration": 0.85,
  "buoy": {
   "station": "46232 Point Loma South",
-  "observed": 1798656960.0,
-  "wave_ft": 8.8587,
-  "swell_ft": 7.8744,
-  "swell_s": 13.3,
+  "observed": 1798658760.0,
+  "wave_ft": 7.5463,
+  "swell_ft": 6.2339,
+  "swell_s": 14.3,
   "swell_dir": "WNW",
   "wind_wave_ft": 3.9372,
-  "wind_wave_s": 9.1,
+  "wind_wave_s": 9.9,
   "steepness": "SWELL",
-  "mean_dir": 285.0,
-  "swell_share": 0.79,
+  "mean_dir": 287.0,
+  "swell_share": 0.68,
   "water_f": 68.9,
-  "quality": "clean groundswell"
+  "quality": "groundswell with some wind chop mixed in"
  },
  "water": {
   "f": 69,
   "readings": {
    "buoy 46232": 68.9,
-   "Scripps Pier": 68.4,
    "NWS forecast": 69.0
   },
   "agree": true
@@ -52,218 +51,7 @@
  },
  "tides": {
   "station": "9410230 La Jolla (Scripps Pier)",
-  "hilo": [
-   {
-    "ts": 1798650000.0,
-    "ft": 1.765,
-    "type": "L"
-   },
-   {
-    "ts": 1798669260.0,
-    "ft": 3.351,
-    "type": "H"
-   },
-   {
-    "ts": 1798691100.0,
-    "ft": 1.132,
-    "type": "L"
-   },
-   {
-    "ts": 1798716600.0,
-    "ft": 4.829,
-    "type": "H"
-   },
-   {
-    "ts": 1798742100.0,
-    "ft": 1.252,
-    "type": "L"
-   },
-   {
-    "ts": 1798762380.0,
-    "ft": 2.898,
-    "type": "H"
-   },
-   {
-    "ts": 1798780380.0,
-    "ft": 1.721,
-    "type": "L"
-   },
-   {
-    "ts": 1798805880.0,
-    "ft": 5.088,
-    "type": "H"
-   },
-   {
-    "ts": 1798832880.0,
-    "ft": 0.621,
-    "type": "L"
-   },
-   {
-    "ts": 1798855380.0,
-    "ft": 2.838,
-    "type": "H"
-   },
-   {
-    "ts": 1798870380.0,
-    "ft": 2.138,
-    "type": "L"
-   },
-   {
-    "ts": 1798895160.0,
-    "ft": 5.273,
-    "type": "H"
-   },
-   {
-    "ts": 1798922460.0,
-    "ft": 0.098,
-    "type": "L"
-   },
-   {
-    "ts": 1798946280.0,
-    "ft": 3.028,
-    "type": "H"
-   },
-   {
-    "ts": 1798960260.0,
-    "ft": 2.384,
-    "type": "L"
-   },
-   {
-    "ts": 1798984140.0,
-    "ft": 5.434,
-    "type": "H"
-   },
-   {
-    "ts": 1799011380.0,
-    "ft": -0.295,
-    "type": "L"
-   },
-   {
-    "ts": 1799035620.0,
-    "ft": 3.217,
-    "type": "H"
-   },
-   {
-    "ts": 1799049720.0,
-    "ft": 2.477,
-    "type": "L"
-   },
-   {
-    "ts": 1799072880.0,
-    "ft": 5.575,
-    "type": "H"
-   },
-   {
-    "ts": 1799099940.0,
-    "ft": -0.557,
-    "type": "L"
-   },
-   {
-    "ts": 1799124120.0,
-    "ft": 3.351,
-    "type": "H"
-   },
-   {
-    "ts": 1799138700.0,
-    "ft": 2.456,
-    "type": "L"
-   },
-   {
-    "ts": 1799161440.0,
-    "ft": 5.697,
-    "type": "H"
-   },
-   {
-    "ts": 1799188260.0,
-    "ft": -0.711,
-    "type": "L"
-   },
-   {
-    "ts": 1799212200.0,
-    "ft": 3.438,
-    "type": "H"
-   },
-   {
-    "ts": 1799227260.0,
-    "ft": 2.364,
-    "type": "L"
-   },
-   {
-    "ts": 1799249820.0,
-    "ft": 5.793,
-    "type": "H"
-   },
-   {
-    "ts": 1799276400.0,
-    "ft": -0.782,
-    "type": "L"
-   },
-   {
-    "ts": 1799300100.0,
-    "ft": 3.499,
-    "type": "H"
-   },
-   {
-    "ts": 1799315640.0,
-    "ft": 2.246,
-    "type": "L"
-   },
-   {
-    "ts": 1799338200.0,
-    "ft": 5.84,
-    "type": "H"
-   },
-   {
-    "ts": 1799364540.0,
-    "ft": -0.782,
-    "type": "L"
-   },
-   {
-    "ts": 1799388000.0,
-    "ft": 3.552,
-    "type": "H"
-   },
-   {
-    "ts": 1799404020.0,
-    "ft": 2.139,
-    "type": "L"
-   },
-   {
-    "ts": 1799426460.0,
-    "ft": 5.809,
-    "type": "H"
-   },
-   {
-    "ts": 1799452620.0,
-    "ft": -0.712,
-    "type": "L"
-   },
-   {
-    "ts": 1799475960.0,
-    "ft": 3.608,
-    "type": "H"
-   },
-   {
-    "ts": 1799492460.0,
-    "ft": 2.068,
-    "type": "L"
-   },
-   {
-    "ts": 1799514720.0,
-    "ft": 5.672,
-    "type": "H"
-   },
-   {
-    "ts": 1799540700.0,
-    "ft": -0.567,
-    "type": "L"
-   },
-   {
-    "ts": 1799563980.0,
-    "ft": 3.675,
-    "type": "H"
-   }
-  ]
+  "hilo": []
  },
  "spots": [
   {
@@ -284,10 +72,10 @@
     "wind": "cross-shore",
     "wind_mph": 15.0,
     "wind_dir": "S",
-    "tide_ft": 2.5,
-    "tide_dir": "rising",
-    "score": 0.25,
-    "rating": "marginal",
+    "tide_ft": null,
+    "tide_dir": null,
+    "score": 0.45,
+    "rating": "fair",
     "src": "CDIP nowcast"
    },
    "best_windows": [
@@ -295,25 +83,25 @@
      "date": "2026-12-30",
      "day": "Wed",
      "start": "12p",
-     "end": "1p",
+     "end": "5p",
      "start_ts": 1798660800.0,
-     "score": 0.2,
-     "rating": "poor",
+     "score": 0.45,
+     "rating": "fair",
      "face_txt": "6\u20139 ft",
      "words": "overhead",
      "period_s": 13,
      "dir": "W",
      "wind": "cross-shore",
      "wind_mph": 15.0,
-     "tide_ft": 2.7,
-     "tide_dir": "rising"
+     "tide_ft": null,
+     "tide_dir": null
     },
     {
      "date": "2026-12-31",
      "day": "Thu",
-     "start": "8a",
+     "start": "7a",
      "end": "12p",
-     "start_ts": 1798732800.0,
+     "start_ts": 1798729200.0,
      "score": 0.45,
      "rating": "fair",
      "face_txt": "6\u201310 ft",
@@ -321,26 +109,26 @@
      "period_s": 14,
      "dir": "W",
      "wind": "cross-shore",
-     "wind_mph": 20.0,
-     "tide_ft": 1.6,
-     "tide_dir": "falling"
+     "wind_mph": 15.0,
+     "tide_ft": null,
+     "tide_dir": null
     },
     {
      "date": "2027-01-01",
      "day": "Fri",
-     "start": "9a",
+     "start": "7a",
      "end": "2p",
-     "start_ts": 1798822800.0,
+     "start_ts": 1798815600.0,
      "score": 0.45,
      "rating": "fair",
-     "face_txt": "8\u201312 ft",
+     "face_txt": "7\u201312 ft",
      "words": "well overhead",
      "period_s": 17,
      "dir": "W",
      "wind": "cross-shore",
-     "wind_mph": 35.0,
-     "tide_ft": 1.9,
-     "tide_dir": "falling"
+     "wind_mph": 30.0,
+     "tide_ft": null,
+     "tide_dir": null
     }
    ],
    "events": [
@@ -378,8 +166,8 @@
     "wind": "cross-shore",
     "wind_mph": 15.0,
     "wind_dir": "S",
-    "tide_ft": 2.5,
-    "tide_dir": "rising",
+    "tide_ft": null,
+    "tide_dir": null,
     "score": 0.45,
     "rating": "marginal",
     "src": "CDIP nowcast"
@@ -389,7 +177,7 @@
      "date": "2026-12-30",
      "day": "Wed",
      "start": "12p",
-     "end": "2p",
+     "end": "5p",
      "start_ts": 1798660800.0,
      "score": 0.45,
      "rating": "fair",
@@ -399,8 +187,8 @@
      "dir": "W",
      "wind": "cross-shore",
      "wind_mph": 15.0,
-     "tide_ft": 2.7,
-     "tide_dir": "rising"
+     "tide_ft": null,
+     "tide_dir": null
     },
     {
      "date": "2026-12-31",
@@ -408,33 +196,33 @@
      "start": "7a",
      "end": "12p",
      "start_ts": 1798729200.0,
-     "score": 0.43,
-     "rating": "marginal",
-     "face_txt": "7\u201310 ft",
+     "score": 0.45,
+     "rating": "fair",
+     "face_txt": "6\u201310 ft",
      "words": "well overhead",
-     "period_s": 14,
+     "period_s": 13,
      "dir": "W",
      "wind": "cross-shore",
-     "wind_mph": 20.0,
-     "tide_ft": 1.3,
-     "tide_dir": "rising"
+     "wind_mph": 15.0,
+     "tide_ft": null,
+     "tide_dir": null
     },
     {
      "date": "2027-01-01",
      "day": "Fri",
-     "start": "8a",
+     "start": "7a",
      "end": "2p",
-     "start_ts": 1798819200.0,
-     "score": 0.31,
+     "start_ts": 1798815600.0,
+     "score": 0.37,
      "rating": "marginal",
      "face_txt": "8\u201312 ft",
      "words": "well overhead",
      "period_s": 15,
      "dir": "W",
      "wind": "cross-shore",
-     "wind_mph": 35.0,
-     "tide_ft": 2.9,
-     "tide_dir": "falling"
+     "wind_mph": 30.0,
+     "tide_ft": null,
+     "tide_dir": null
     }
    ],
    "events": [
@@ -479,8 +267,8 @@
     "wind": "cross-shore",
     "wind_mph": 15.0,
     "wind_dir": "S",
-    "tide_ft": 2.5,
-    "tide_dir": "rising",
+    "tide_ft": null,
+    "tide_dir": null,
     "score": 0.38,
     "rating": "marginal",
     "src": "CDIP nowcast"
@@ -490,7 +278,7 @@
      "date": "2026-12-30",
      "day": "Wed",
      "start": "12p",
-     "end": "2p",
+     "end": "5p",
      "start_ts": 1798660800.0,
      "score": 0.45,
      "rating": "fair",
@@ -500,8 +288,8 @@
      "dir": "W",
      "wind": "cross-shore",
      "wind_mph": 15.0,
-     "tide_ft": 2.7,
-     "tide_dir": "rising"
+     "tide_ft": null,
+     "tide_dir": null
     },
     {
      "date": "2026-12-31",
@@ -509,33 +297,33 @@
      "start": "7a",
      "end": "12p",
      "start_ts": 1798729200.0,
-     "score": 0.36,
+     "score": 0.39,
      "rating": "marginal",
-     "face_txt": "7\u201310 ft",
+     "face_txt": "6\u201310 ft",
      "words": "well overhead",
-     "period_s": 14,
+     "period_s": 13,
      "dir": "W",
      "wind": "cross-shore",
-     "wind_mph": 20.0,
-     "tide_ft": 1.3,
-     "tide_dir": "rising"
+     "wind_mph": 15.0,
+     "tide_ft": null,
+     "tide_dir": null
     },
     {
      "date": "2027-01-01",
      "day": "Fri",
-     "start": "8a",
+     "start": "7a",
      "end": "2p",
-     "start_ts": 1798819200.0,
-     "score": 0.25,
-     "rating": "poor",
+     "start_ts": 1798815600.0,
+     "score": 0.29,
+     "rating": "marginal",
      "face_txt": "8\u201312 ft",
      "words": "well overhead",
      "period_s": 15,
      "dir": "W",
      "wind": "cross-shore",
-     "wind_mph": 35.0,
-     "tide_ft": 2.9,
-     "tide_dir": "falling"
+     "wind_mph": 30.0,
+     "tide_ft": null,
+     "tide_dir": null
     }
    ],
    "events": [
@@ -580,8 +368,8 @@
     "wind": "cross-shore",
     "wind_mph": 15.0,
     "wind_dir": "S",
-    "tide_ft": 2.5,
-    "tide_dir": "rising",
+    "tide_ft": null,
+    "tide_dir": null,
     "score": 0.1,
     "rating": "poor",
     "src": "CDIP nowcast"
@@ -601,8 +389,8 @@
      "dir": "W",
      "wind": "cross-shore",
      "wind_mph": 15.0,
-     "tide_ft": 2.7,
-     "tide_dir": "rising"
+     "tide_ft": null,
+     "tide_dir": null
     },
     {
      "date": "2026-12-31",
@@ -610,16 +398,16 @@
      "start": "7a",
      "end": "5p",
      "start_ts": 1798729200.0,
-     "score": 0.1,
+     "score": 0.11,
      "rating": "poor",
-     "face_txt": "6\u201310 ft",
-     "words": "well overhead",
+     "face_txt": "6\u20139 ft",
+     "words": "overhead",
      "period_s": 14,
      "dir": "W",
      "wind": "cross-shore",
-     "wind_mph": 20.0,
-     "tide_ft": 1.3,
-     "tide_dir": "rising"
+     "wind_mph": 15.0,
+     "tide_ft": null,
+     "tide_dir": null
     },
     {
      "date": "2027-01-01",
@@ -627,16 +415,16 @@
      "start": "7a",
      "end": "5p",
      "start_ts": 1798815600.0,
-     "score": 0.08,
+     "score": 0.09,
      "rating": "poor",
-     "face_txt": "7\u201312 ft",
+     "face_txt": "7\u201311 ft",
      "words": "well overhead",
-     "period_s": 17,
+     "period_s": 15,
      "dir": "W",
      "wind": "cross-shore",
-     "wind_mph": 40.0,
-     "tide_ft": 0.6,
-     "tide_dir": "rising"
+     "wind_mph": 30.0,
+     "tide_ft": null,
+     "tide_dir": null
     }
    ],
    "events": [
@@ -767,9 +555,9 @@
  "status": {
   "buoy_46232": "ok",
   "wind_nws": "ok",
-  "tides_9410230": "ok",
+  "tides_9410230": "failed: https://api.tidesandcurrents.noaa.gov/api/prod/datagetter: HTTP Error 504: Gateway Timeout",
   "nws_srf": "ok",
-  "water_9410230": "ok",
+  "water_9410230": "failed: https://api.tidesandcurrents.noaa.gov/api/prod/datagetter: HTTP Error 502: Bad Gateway",
   "mop_D0308_gfs": "ok",
   "mop_D0308_ecmwf": "ok",
   "mop_D0308_nowcast": "ok",

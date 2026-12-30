@@ -1,5 +1,5 @@
 {
-  "fetched_at_utc": "2026-12-30T19:33:08Z",
+  "fetched_at_utc": "2026-12-30T19:55:03Z",
   "location": {
     "weather": "La Mesa, CA 91942 (NWS SGX point forecast)",
     "surf": "Mission Beach / Pacific Beach, San Diego"
@@ -50,67 +50,26 @@
     ]
   },
   "buoy_46258_mission_bay": {
-    "observed_utc": "2026-12-30T18:56Z",
-    "waveHeightFt": 7.2,
+    "observed_utc": "2026-12-30T19:26Z",
+    "waveHeightFt": 6.9,
     "dominantPeriodS": 14,
-    "avgPeriodS": 8.5,
-    "meanWaveDirDeg": 281,
+    "avgPeriodS": 8.0,
+    "meanWaveDirDeg": 278,
     "waterTempF": 69.3,
     "waterTempC": 20.7,
     "waterTempSuspect": false
   },
   "buoy_46225_torrey_pines": {
-    "observed_utc": "2026-12-30T18:56Z",
-    "waveHeightFt": 6.6,
-    "dominantPeriodS": 15,
-    "avgPeriodS": 9.4,
-    "meanWaveDirDeg": 274,
-    "waterTempF": 68.9,
-    "waterTempC": 20.5,
+    "observed_utc": "2026-12-30T19:26Z",
+    "waveHeightFt": 7.2,
+    "dominantPeriodS": 14,
+    "avgPeriodS": 9.7,
+    "meanWaveDirDeg": 267,
+    "waterTempF": 69.1,
+    "waterTempC": 20.6,
     "waterTempSuspect": false
   },
-  "tides_san_diego_9410170": [
-    {
-      "time_pt": "2026-12-30 02:35",
-      "type": "High",
-      "heightFt": 4.937
-    },
-    {
-      "time_pt": "2026-12-30 08:59",
-      "type": "Low",
-      "heightFt": 1.912
-    },
-    {
-      "time_pt": "2026-12-30 14:23",
-      "type": "High",
-      "heightFt": 3.679
-    },
-    {
-      "time_pt": "2026-12-30 20:30",
-      "type": "Low",
-      "heightFt": 1.217
-    },
-    {
-      "time_pt": "2026-12-31 03:31",
-      "type": "High",
-      "heightFt": 5.185
-    },
-    {
-      "time_pt": "2026-12-31 10:36",
-      "type": "Low",
-      "heightFt": 1.381
-    },
-    {
-      "time_pt": "2026-12-31 16:07",
-      "type": "High",
-      "heightFt": 3.205
-    },
-    {
-      "time_pt": "2026-12-31 21:20",
-      "type": "Low",
-      "heightFt": 1.806
-    }
-  ],
+  "tides_san_diego_9410170": null,
   "swell_forecast_open_meteo": [
     {
       "date": "2026-12-30",
