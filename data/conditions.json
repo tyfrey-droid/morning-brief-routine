@@ -1,11 +1,11 @@
 {
-  "fetched_at_utc": "2027-01-01T19:52:47Z",
+  "fetched_at_utc": "2027-01-01T20:31:20Z",
   "location": {
     "weather": "La Mesa, CA 91942 (NWS SGX point forecast)",
     "surf": "Mission Beach / Pacific Beach, San Diego"
   },
   "weather": {
-    "updated": "2027-01-01T18:19:01+00:00",
+    "updated": "2027-01-01T19:53:15+00:00",
     "periods": [
       {
         "name": "New Year's Day",
@@ -50,67 +50,26 @@
     ]
   },
   "buoy_46258_mission_bay": {
-    "observed_utc": "2027-01-01T19:26Z",
-    "waveHeightFt": 14.4,
+    "observed_utc": "2027-01-01T19:56Z",
+    "waveHeightFt": 14.1,
     "dominantPeriodS": 8,
-    "avgPeriodS": 7.7,
-    "meanWaveDirDeg": 185,
+    "avgPeriodS": 8.0,
+    "meanWaveDirDeg": 183,
     "waterTempF": 68.7,
     "waterTempC": 20.4,
     "waterTempSuspect": false
   },
   "buoy_46225_torrey_pines": {
-    "observed_utc": "2027-01-01T19:26Z",
-    "waveHeightFt": 14.4,
+    "observed_utc": "2027-01-01T19:56Z",
+    "waveHeightFt": 13.8,
     "dominantPeriodS": 8,
-    "avgPeriodS": 7.4,
-    "meanWaveDirDeg": 190,
+    "avgPeriodS": 7.5,
+    "meanWaveDirDeg": 204,
     "waterTempF": 68.7,
     "waterTempC": 20.4,
     "waterTempSuspect": false
   },
-  "tides_san_diego_9410170": [
-    {
-      "time_pt": "2027-01-01 04:20",
-      "type": "High",
-      "heightFt": 5.458
-    },
-    {
-      "time_pt": "2027-01-01 11:48",
-      "type": "Low",
-      "heightFt": 0.737
-    },
-    {
-      "time_pt": "2027-01-01 17:50",
-      "type": "High",
-      "heightFt": 3.101
-    },
-    {
-      "time_pt": "2027-01-01 22:19",
-      "type": "Low",
-      "heightFt": 2.211
-    },
-    {
-      "time_pt": "2027-01-02 05:08",
-      "type": "High",
-      "heightFt": 5.657
-    },
-    {
-      "time_pt": "2027-01-02 12:43",
-      "type": "Low",
-      "heightFt": 0.194
-    },
-    {
-      "time_pt": "2027-01-02 19:08",
-      "type": "High",
-      "heightFt": 3.278
-    },
-    {
-      "time_pt": "2027-01-02 23:14",
-      "type": "Low",
-      "heightFt": 2.447
-    }
-  ],
+  "tides_san_diego_9410170": null,
   "swell_forecast_open_meteo": [
     {
       "date": "2027-01-01",
