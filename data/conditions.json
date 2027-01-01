@@ -1,103 +1,103 @@
 {
-  "fetched_at_utc": "2026-12-30T19:55:03Z",
+  "fetched_at_utc": "2027-01-01T13:34:40Z",
   "location": {
     "weather": "La Mesa, CA 91942 (NWS SGX point forecast)",
     "surf": "Mission Beach / Pacific Beach, San Diego"
   },
   "weather": {
-    "updated": "2026-12-30T08:37:14+00:00",
+    "updated": "2027-01-01T09:13:45+00:00",
     "periods": [
       {
-        "name": "Today",
-        "temperature": 63,
-        "temperatureUnit": "F",
-        "windSpeed": "5 to 10 mph",
-        "windDirection": "S",
-        "shortForecast": "Chance Rain Showers",
-        "detailedForecast": "A chance of rain showers. Mostly cloudy, with a high near 63. South wind 5 to 10 mph. Chance of precipitation is 40%. New rainfall amounts less than a tenth of an inch possible.",
-        "precipChancePct": 42
-      },
-      {
-        "name": "Tonight",
-        "temperature": 55,
-        "temperatureUnit": "F",
-        "windSpeed": "5 to 10 mph",
-        "windDirection": "S",
-        "shortForecast": "Rain Showers Likely",
-        "detailedForecast": "Rain showers likely. Cloudy, with a low around 55. South wind 5 to 10 mph. Chance of precipitation is 70%. New rainfall amounts between a quarter and half of an inch possible.",
-        "precipChancePct": 71
-      },
-      {
-        "name": "Thursday",
-        "temperature": 64,
-        "temperatureUnit": "F",
-        "windSpeed": "10 to 15 mph",
-        "windDirection": "S",
-        "shortForecast": "Rain Showers",
-        "detailedForecast": "Rain showers. Mostly cloudy, with a high near 64. South wind 10 to 15 mph, with gusts as high as 25 mph. Chance of precipitation is 80%. New rainfall amounts between a half and three quarters of an inch possible.",
-        "precipChancePct": 78
-      },
-      {
-        "name": "Thursday Night",
-        "temperature": 55,
+        "name": "Overnight",
+        "temperature": 54,
         "temperatureUnit": "F",
         "windSpeed": "10 mph",
+        "windDirection": "SE",
+        "shortForecast": "Showers And Thunderstorms",
+        "detailedForecast": "Rain showers likely before 4am, then showers and thunderstorms. Cloudy, with a low around 54. Southeast wind around 10 mph, with gusts as high as 20 mph. Chance of precipitation is 90%. New rainfall amounts between a half and three quarters of an inch possible.",
+        "precipChancePct": 93
+      },
+      {
+        "name": "New Year's Day",
+        "temperature": 65,
+        "temperatureUnit": "F",
+        "windSpeed": "10 to 20 mph",
         "windDirection": "S",
         "shortForecast": "Showers And Thunderstorms",
-        "detailedForecast": "Rain showers likely before 4am, then showers and thunderstorms. Some of the storms could produce heavy rain. Mostly cloudy, with a low around 55. South wind around 10 mph, with gusts as high as 20 mph. Chance of precipitation is 80%. New rainfall amounts between three quarters and one inch possible.",
-        "precipChancePct": 82
+        "detailedForecast": "Showers and thunderstorms. Cloudy, with a high near 65. South wind 10 to 20 mph, with gusts as high as 35 mph. Chance of precipitation is 100%. New rainfall amounts between 1 and 2 inches possible.",
+        "precipChancePct": 100
+      },
+      {
+        "name": "Friday Night",
+        "temperature": 48,
+        "temperatureUnit": "F",
+        "windSpeed": "10 to 15 mph",
+        "windDirection": "SW",
+        "shortForecast": "Showers And Thunderstorms",
+        "detailedForecast": "Showers and thunderstorms. Cloudy, with a low around 48. Southwest wind 10 to 15 mph, with gusts as high as 25 mph. Chance of precipitation is 100%. New rainfall amounts between 1 and 2 inches possible.",
+        "precipChancePct": 100
+      },
+      {
+        "name": "Saturday",
+        "temperature": 61,
+        "temperatureUnit": "F",
+        "windSpeed": "5 to 15 mph",
+        "windDirection": "W",
+        "shortForecast": "Rain Showers",
+        "detailedForecast": "Rain showers before 4pm. Mostly cloudy, with a high near 61. West wind 5 to 15 mph, with gusts as high as 25 mph. Chance of precipitation is 100%. New rainfall amounts between a quarter and half of an inch possible.",
+        "precipChancePct": 97
       }
     ]
   },
   "buoy_46258_mission_bay": {
-    "observed_utc": "2026-12-30T19:26Z",
-    "waveHeightFt": 6.9,
+    "observed_utc": "2027-01-01T12:56Z",
+    "waveHeightFt": 11.2,
     "dominantPeriodS": 14,
-    "avgPeriodS": 8.0,
-    "meanWaveDirDeg": 278,
-    "waterTempF": 69.3,
-    "waterTempC": 20.7,
+    "avgPeriodS": 7.5,
+    "meanWaveDirDeg": 277,
+    "waterTempF": 68.9,
+    "waterTempC": 20.5,
     "waterTempSuspect": false
   },
   "buoy_46225_torrey_pines": {
-    "observed_utc": "2026-12-30T19:26Z",
-    "waveHeightFt": 7.2,
-    "dominantPeriodS": 14,
-    "avgPeriodS": 9.7,
-    "meanWaveDirDeg": 267,
-    "waterTempF": 69.1,
-    "waterTempC": 20.6,
+    "observed_utc": "2027-01-01T12:56Z",
+    "waveHeightFt": 8.9,
+    "dominantPeriodS": 15,
+    "avgPeriodS": 7.7,
+    "meanWaveDirDeg": 280,
+    "waterTempF": 68.7,
+    "waterTempC": 20.4,
     "waterTempSuspect": false
   },
   "tides_san_diego_9410170": null,
   "swell_forecast_open_meteo": [
     {
-      "date": "2026-12-30",
-      "waveHeightMaxFt": 7.021,
-      "swellHeightMaxFt": 6.955,
-      "swellPeriodMaxS": 10.75,
-      "swellDirDeg": 267
-    },
-    {
-      "date": "2026-12-31",
-      "waveHeightMaxFt": 8.005,
-      "swellHeightMaxFt": 7.283,
-      "swellPeriodMaxS": 10.45,
-      "swellDirDeg": 265
-    },
-    {
       "date": "2027-01-01",
-      "waveHeightMaxFt": 10.827,
-      "swellHeightMaxFt": 6.890,
-      "swellPeriodMaxS": 12.65,
-      "swellDirDeg": 262
+      "waveHeightMaxFt": 10.564,
+      "swellHeightMaxFt": 7.546,
+      "swellPeriodMaxS": 12.15,
+      "swellDirDeg": 269
     },
     {
       "date": "2027-01-02",
-      "waveHeightMaxFt": 12.598,
-      "swellHeightMaxFt": 9.908,
-      "swellPeriodMaxS": 9.85,
-      "swellDirDeg": 231
+      "waveHeightMaxFt": 12.073,
+      "swellHeightMaxFt": 8.727,
+      "swellPeriodMaxS": 9.55,
+      "swellDirDeg": 243
+    },
+    {
+      "date": "2027-01-03",
+      "waveHeightMaxFt": 9.055,
+      "swellHeightMaxFt": 8.268,
+      "swellPeriodMaxS": 8.30,
+      "swellDirDeg": 254
+    },
+    {
+      "date": "2027-01-04",
+      "waveHeightMaxFt": 4.856,
+      "swellHeightMaxFt": 3.806,
+      "swellPeriodMaxS": 7.00,
+      "swellDirDeg": 254
     }
   ]
 }
