@@ -87,8 +87,9 @@ and the surf rows in its CHANGE 4. In short:
 - Before writing content, `git pull origin main` FIRST and read the last
   ~7 days of archive/ briefs for the anti-redundancy filter (a previous run
   drafted against a stale clone and had to redo several sections).
-- Every bullet: bolded 3–8 word headline (`<strong>`) then 1–3 sentence
-  summary, links whose display name matches the linked domain.
+- Every news story: bolded 3–8 word headline + ONE summary sentence, with the
+  rest folded behind a tap — see "Story format" below. Link display names match
+  the linked domain.
 - Section order: World · US & Politics · Tech & AI (practical AI leads —
   see the ⚡ section below) · 🏀 Sports (NBA: Blazers
   first, Warriors second, league-wide; max 1–2 big non-NBA items) ·
@@ -102,6 +103,68 @@ and the surf rows in its CHANGE 4. In short:
   Flag any news involving that ship inside World or US & Politics. Exempt from
   the consensus rule and from the section bullet cap; strict sourcing and a
   privacy rule apply.
+
+## 🌍 World & 🇺🇸 US — Reuters leads story selection (2027-01-02, reader request)
+
+Reuters is the heaviest weight and the main guide for these two sections.
+Start here, before any other search:
+
+    python3 scripts/reuters_headlines.py 3    # days since the last brief
+
+It lists Reuters headlines with times, through Google News.
+
+- **Most World and US items should be stories on that list.** Several Reuters
+  headlines on one development mean it is a top story. The list is in time
+  order, not order of importance, so judge weight by that clustering.
+- A story on the Reuters list plus ONE other credible outlet qualifies. This
+  replaces the stored prompt's 3-outlet scoring. A story Reuters is not
+  carrying needs a strong reason: 3+ other outlets leading on it. The ⚓ watch
+  keeps its own exemption. The water-cooler gate and anti-redundancy rules
+  still apply.
+- **Headlines only.** reuters.com refuses this sandbox and Claude's search tool,
+  and it cannot be added to the allowlist. Do not retry it or look for
+  mirrors. Take every fact from an outlet whose report you actually read or
+  got in search results, preferring ones that carry wire copy.
+- **Do not cite Reuters** or link the Google News redirect: nobody read the
+  article, and the link domain would not match. Cite the outlets the facts
+  came from.
+- If the script fails, use the stored prompt's consensus method and say so in
+  the report in one line.
+
+## Closing quote — wider pool (2027-01-02, reader request)
+
+Pick from `QUOTES.md`, which holds the rules, and run
+`python3 scripts/recent_quotes.py` first. This SUPERSEDES the stored prompt's
+six-author rotation and 30-day repeat rule: alternate the original six with
+the wider list, vary the subject, no quote repeated within 90 days.
+
+## Story format: headline + one sentence, tap for the rest (2027-01-02, reader request)
+
+This SUPERSEDES the stored routine prompt's bullet HTML and its "1–3 sentence"
+rule, for every news section (World through Mito). Collapsed, a story is the
+headline and one sentence; tapping it unfolds the full summary. Reuse the CSS
+and markup already in the live `index.html`:
+
+    <li class="story"><details>
+    <summary><strong>Headline, 3–8 words</strong> <span class="gist">One sentence.</span></summary>
+    <div class="more">
+    <p>The rest of the summary, 3–4 sentences.</p>
+    <p class="src"><a href="URL">Source</a>, <a href="URL">Source</a> <button class="flag" data-story="…" aria-label="Flag this story">&#9873;</button></p>
+    </div>
+    </details></li>
+
+- **The gist** is one plain sentence, about 25 words at most, that stands on
+  its own: what happened and the key number or consequence. A reader who never
+  taps should still know the news. No teasing, no semicolon chains. Any caveat
+  that changes the meaning (a claim not confirmed, a ruling not yet in force)
+  belongs in the gist, not only in the fold.
+- **The fold** is 3–4 sentences that ADD to the gist: context, figures, what
+  is next. Do not restate the gist. Past 5 sentences, cut.
+- Sources and the flag button go inside the fold. Never put a link or button
+  inside `<summary>`; it fights with the tap.
+- Everything starts closed (no `open` attribute). No JavaScript is needed.
+- NOT folded: 🎒 School (already one sentence, plain `<li>`), Weather, Surf,
+  and the quote. `.srcnote` lines stay visible, one sentence at most.
 
 ## ⚡ Tech & AI — practical AI added 2026-10-27 by reader request
 
@@ -149,7 +212,8 @@ reader could try this week, with enough specifics to act on it:
   generated footage, music or voice in client work.
 
 Each practical bullet: what it is, what it does for an editor or a solo
-business owner, how to try it and what it costs — 2–3 sentences. Add one
+business owner, how to try it and what it costs, split
+between gist and fold. Add one
 plain caveat when it is real (beta quality, cloud upload of client footage,
 licensing ambiguity). No hype words.
 

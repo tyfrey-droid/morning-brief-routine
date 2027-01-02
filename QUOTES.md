@@ -2,17 +2,25 @@
 
 Internal notes. Never published to Pages.
 
-Why this file exists: the closing quote rotates six authors and must not repeat a *specific
-quote* inside 30 days. Three consecutive runs lost time re-searching for a usable line and one
-nearly shipped a reviewer's paraphrase as a direct quotation. Pick from here first. Only add a
-line you have actually verified.
+Widened 2027-01-02 by reader request: the quotes had become redundant. Six authors, and nearly
+every line about suffering or trust in God, with the same few coming round every month.
 
 ## Rules
 
-- Rotate the author so none repeats too often; prefer the author least recently used.
-- Never reuse the same *quote* within 30 days, even if the author is due.
-- Same book, different quote is fine.
-- Record every use in the log at the bottom, so the next run does not have to re-read archives.
+- FIRST run `python3 scripts/recent_quotes.py`. It lists what actually shipped in the last 90
+  days, read from the archive. It replaces the hand-kept use log, which had gaps. Ignore the
+  "Used" notes below; they are old and incomplete.
+- Alternate: one issue from the original six (Bonhoeffer, Augustine, MLK, Chambers, Keller,
+  Swinton), the next from the wider list. Within each group take the least recently used.
+- Never reuse the same quote, or a shorter or longer cut of it, within 90 days.
+- Vary the subject. Do not run the same theme two issues in a row, and keep suffering to about
+  one issue in five. Other themes: work and craft, attention, wonder and nature, rest, neighbours,
+  friendship and community, gratitude, joy, justice, ordinary days.
+- The wider list starts with one line each, so it runs out in about two months. When a run has
+  time, add one newly checked line, by these writers or others like them (Nouwen, Buechner,
+  Merton, Thurman, George Herbert, George MacDonald, L'Engle). Keep the spirit: thoughtful
+  writers on faith and being human, not motivational posters.
+- Only add a line whose wording and source you have confirmed.
 
 ## Verified — safe to ship
 
@@ -70,6 +78,37 @@ line you have actually verified.
   success, or linear movements toward personal goals. It is a way of love, a way of the heart."
   — *Becoming Friends of Time*. Used 2026-08-20.
 
+### Wider list (added 2027-01-02)
+
+Wording checked through web search results, not against the books themselves: every source site
+was unreachable. Ship as written; do not extend a line from memory.
+
+- **C.S. Lewis** (neighbours): "There are no ordinary people. You have never talked to a mere
+  mortal." — *The Weight of Glory*
+- **Marilynne Robinson** (gratitude): "There are a thousand thousand reasons to live this life,
+  every one of them sufficient." — *Gilead*
+- **Dorothy Day** (community): "We have all known the long loneliness and we have learned that the
+  only solution is love and that love comes with community." — *The Long Loneliness*
+- **Dorothy Sayers** (work): "The only Christian work is good work well done." — "Why Work?"
+- **G.K. Chesterton** (joy, ordinary days): "But perhaps God is strong enough to exult in
+  monotony." — *Orthodoxy*
+- **Wendell Berry** (nature, place): "There are no unsacred places; there are only sacred places
+  and desecrated places." — "How to Be a Poet," *Given*
+- **Gerard Manley Hopkins** (wonder): "There lives the dearest freshness deep down things."
+  — "God's Grandeur"
+- **Simone Weil** (attention): "Attention is the rarest and purest form of generosity."
+  — letter to Joë Bousquet, 1942
+- **Abraham Joshua Heschel** (rest): "The seventh day is like a palace in time with a kingdom for
+  all." — *The Sabbath*
+- **Brother Lawrence** (work, prayer): "The time of business does not with me differ from the time
+  of prayer." — *The Practice of the Presence of God*
+- **Blaise Pascal** (stillness): "I have discovered that all the unhappiness of men arises from one
+  single fact, that they cannot stay quietly in their own chamber." — *Pensées*
+- **John Donne** (neighbours): "Any man's death diminishes me, because I am involved in mankind."
+  — *Devotions upon Emergent Occasions*, Meditation XVII
+- **Julian of Norwich** (hope): "Thou shalt not be overcome." — *Revelations of Divine Love*,
+  Chapter 68
+
 ## Do NOT ship — unverified
 
 Three runs (2026-09-04, 09-07, 09-09) have failed to verify a second Swinton line from open
@@ -92,54 +131,6 @@ sources. Stop re-searching these; they are not confirmable without a physical co
 Swinton is the right author for this reader (disability, dementia, suffering, presence), so this is
 worth fixing properly: the fix is one verified page reference, not another live search. Until then,
 when Swinton comes up in the rotation, fall through to the next-oldest author.
-
-## Use log (newest first)
-
-| Date | Author | Source |
-|------|--------|--------|
-| 2026-12-21 | Chambers | My Utmost for His Highest ("deliberate confidence in the character of God") |
-| 2026-12-18 | MLK | Strength to Love ("darkness cannot drive out darkness") |
-| 2026-12-16 | Augustine | Confessions, Book I ("our heart is restless") |
-| 2026-12-14 | Keller | Walking with God through Pain and Suffering |
-| 2026-12-11 | Swinton | Dementia: Living in the Memories of God |
-| 2026-12-09 | Bonhoeffer | Letters and Papers from Prison ("in the light of what they suffer") |
-| 2026-12-07 | Chambers | My Utmost for His Highest ("life as we overcome") |
-| 2026-12-04 | MLK | Strength to Love ("the cross we bear precedes the crown") |
-| 2026-12-02 | Keller | Prayer: Experiencing Awe and Intimacy with God |
-| 2026-11-30 | MLK | Strength to Love ("courage faces fear") |
-| 2026-11-27 | Swinton | Becoming Friends of Time |
-| 2026-11-25 | Augustine | Confessions, Book X ("late have I loved you") |
-| 2026-11-23 | Bonhoeffer | Life Together ("gives thanks for little things") |
-| 2026-11-11 | Chambers | My Utmost for His Highest ("built for the valley") |
-| 2026-11-09 | MLK | "Suffering and Faith," The Christian Century, 1960 |
-| 2026-10-19 | Bonhoeffer | Letters and Papers from Prison (Christmas Eve 1943) |
-| 2026-10-16 | Augustine | The City of God, Book XXII, Ch. 30 |
-| 2026-10-14 | Swinton | Becoming Friends of Time |
-| 2026-10-12 | MLK | Nobel Peace Prize acceptance address, Oslo, 1964 |
-| 2026-10-09 | Chambers | My Utmost for His Highest |
-| 2026-10-07 | Keller | Walking with God through Pain and Suffering |
-| 2026-10-05 | Bonhoeffer | Life Together |
-| 2026-10-02 | Augustine | Confessions, Book I |
-| 2026-09-30 | MLK | Strength to Love |
-| 2026-09-28 | Chambers | My Utmost for His Highest |
-| 2026-09-25 | Keller | Walking with God through Pain and Suffering |
-| 2026-09-23 | Swinton | Dementia: Living in the Memories of God |
-| 2026-09-21 | Bonhoeffer | Letters and Papers from Prison ("After Ten Years") |
-| 2026-09-18 | MLK | "Shattered Dreams," Strength to Love |
-| 2026-09-16 | Augustine | Sermon 169 |
-| 2026-09-14 | Chambers | My Utmost for His Highest |
-| 2026-09-11 | Keller | The Meaning of Marriage |
-| 2026-09-09 | Bonhoeffer | Letters and Papers from Prison (Christmas Eve 1943) |
-| 2026-09-07 | MLK | "Suffering and Faith," 1960 |
-| 2026-09-04 | Augustine | Confessions IV |
-| 2026-09-02 | Chambers | My Utmost for His Highest |
-| 2026-08-30 | Keller | Walking with God through Pain and Suffering |
-| 2026-08-27 | Bonhoeffer | Life Together |
-| 2026-08-25 | Augustine | Confessions X |
-| 2026-08-23 | MLK | Letter from Birmingham Jail |
-| 2026-08-20 | Swinton | Becoming Friends of Time |
-| 2026-08-18 | Chambers | My Utmost for His Highest |
-| 2026-08-16 | Keller | The Reason for God |
-| 2026-08-13 | Bonhoeffer | Letters and Papers from Prison |
-| 2026-08-11 | Augustine | Confessions I |
-| 2026-11-13 | Keller | Walking with God through Pain and Suffering (p. 9, "walks with us in the fire") |
+- Buechner, "the place where your deep gladness and the world's deep hunger meet" (*Wishful
+  Thinking*): sources disagree on the wording ("meet" or "coincide"). Check before using.
+- L'Engle, "a light that is so lovely": no source confirmed the book.
